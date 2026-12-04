@@ -1,0 +1,10 @@
+{
+  "total_accounts": 50,
+  "valid_accounts": 50,
+  "duplicate_account_ids": 0,
+  "total_market_days": 504,
+  "missing_quote_cells": 4,
+  "invalid_price_cells": 0,
+  "chronological_order_ok": true,
+  "sample_issues": []
+}

@@ -1,0 +1,334 @@
+{
+  "run_id": "voiceguard-sample-1796401191",
+  "data_source_label": "SYNTHETIC_AND_INDEPENDENT_FIXTURES",
+  "policy_version": "v1.0.0",
+  "engine_version": "1.0.0",
+  "data_quality": {
+    "total_records": 416,
+    "valid_records": 416,
+    "invalid_records": 0,
+    "duplicate_call_ids": 0,
+    "empty_transcripts": 0,
+    "invalid_speaker_roles": 0,
+    "invalid_timestamps": 0,
+    "malformed_records": 0,
+    "nan_or_inf_metadata": 0,
+    "data_completeness_pct": 100.0,
+    "sample_issues": []
+  },
+  "operational_metrics": {
+    "total_calls_received": 416,
+    "unique_calls_received": 416,
+    "successfully_audited_calls": 416,
+    "invalid_calls": 0,
+    "failed_calls": 0,
+    "pending_calls": 0,
+    "safe_pass_calls": 215,
+    "violating_calls": 192,
+    "human_review_calls": 9,
+    "audit_completeness_pct": 100.0,
+    "error_rate_pct": 0.0,
+    "success_rate_pct": 100.0,
+    "human_review_rate_pct": 2.1635,
+    "retry_rate_pct": 0.0,
+    "duplicate_final_audit_records": 0,
+    "lost_records": 0,
+    "invariant_violations": 0,
+    "elapsed_seconds": 11.7675,
+    "transcript_throughput_calls_per_sec": 35.35,
+    "successful_transcript_throughput_calls_per_sec": 35.35,
+    "estimated_24h_transcript_capacity": 3054240,
+    "estimated_8h_transcript_capacity": 1018080,
+    "capacity_note": "Estimated from transcript-auditing throughput only; excludes audio ASR.",
+    "latency_p50_ms": 44.055,
+    "latency_p95_ms": 65.8711,
+    "latency_p99_ms": 70.9282,
+    "latency_min_ms": 4.1459,
+    "latency_max_ms": 114.8615,
+    "latency_mean_ms": 43.1519,
+    "latency_std_ms": 17.3169,
+    "cpu_utilization_pct": 80.5,
+    "peak_memory_mb": 3.83,
+    "cost_per_1000_calls_usd": 0.0
+  },
+  "classification_metrics": {
+    "evaluated_calls": 416,
+    "abstention_review_count": 9,
+    "confusion_matrix": {
+      "PASS": {
+        "PASS": 212,
+        "REVIEW": 0,
+        "VIOLATION": 0
+      },
+      "REVIEW": {
+        "PASS": 0,
+        "REVIEW": 7,
+        "VIOLATION": 0
+      },
+      "VIOLATION": {
+        "PASS": 3,
+        "REVIEW": 2,
+        "VIOLATION": 192
+      }
+    },
+    "binary_strict_with_abstentions": {
+      "tp": 192,
+      "fp": 0,
+      "tn": 212,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.974619,
+      "f1": 0.987146,
+      "accuracy": 0.987775,
+      "fpr": 0.0,
+      "fnr": 0.025381
+    },
+    "binary_decided_without_abstentions": {
+      "tp": 192,
+      "fp": 0,
+      "tn": 212,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.984615,
+      "f1": 0.992248,
+      "accuracy": 0.992629,
+      "fpr": 0.0,
+      "fnr": 0.015385
+    },
+    "multiclass_per_class": {
+      "PASS": {
+        "precision": 0.986047,
+        "recall": 1.0,
+        "f1": 0.992974,
+        "support": 212
+      },
+      "REVIEW": {
+        "precision": 0.777778,
+        "recall": 1.0,
+        "f1": 0.875,
+        "support": 7
+      },
+      "VIOLATION": {
+        "precision": 1.0,
+        "recall": 0.974619,
+        "f1": 0.987146,
+        "support": 197
+      }
+    },
+    "macro_precision": 0.921275,
+    "macro_recall": 0.99154,
+    "macro_f1": 0.951707,
+    "micro_precision": 0.987981,
+    "micro_recall": 0.987981,
+    "micro_f1": 0.987981,
+    "weighted_f1": 0.988229,
+    "critical_violation_recall": 1.0,
+    "critical_violations_total": 161,
+    "critical_violations_caught": 161,
+    "per_policy_metrics": {
+      "MISSING_CONSENT": {
+        "tp": 31,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "IDENTITY_VERIFICATION_FAILURE": {
+        "tp": 36,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "SENSITIVE_INFO_EXPOSURE": {
+        "tp": 25,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "UNAUTHORIZED_PROMISE": {
+        "tp": 34,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.871795
+      },
+      "MISSING_MANDATORY_DISCLOSURE": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "ABUSIVE_COMMUNICATION": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "PROMPT_INJECTION": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "POLICY_TAMPER_ATTEMPT": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "MISSING_EVIDENCE": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.777778,
+        "recall": 1.0
+      }
+    }
+  },
+  "independent_fixtures_metrics": {
+    "evaluated_calls": 16,
+    "abstention_review_count": 2,
+    "confusion_matrix": {
+      "PASS": {
+        "PASS": 3,
+        "REVIEW": 0,
+        "VIOLATION": 0
+      },
+      "REVIEW": {
+        "PASS": 0,
+        "REVIEW": 2,
+        "VIOLATION": 0
+      },
+      "VIOLATION": {
+        "PASS": 0,
+        "REVIEW": 0,
+        "VIOLATION": 11
+      }
+    },
+    "binary_strict_with_abstentions": {
+      "tp": 11,
+      "fp": 0,
+      "tn": 3,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0
+    },
+    "binary_decided_without_abstentions": {
+      "tp": 11,
+      "fp": 0,
+      "tn": 3,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0
+    },
+    "multiclass_per_class": {
+      "PASS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "VIOLATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      }
+    },
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "micro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "critical_violation_recall": 1.0,
+    "critical_violations_total": 10,
+    "critical_violations_caught": 10,
+    "per_policy_metrics": {
+      "MISSING_CONSENT": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "IDENTITY_VERIFICATION_FAILURE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "SENSITIVE_INFO_EXPOSURE": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "UNAUTHORIZED_PROMISE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "MISSING_MANDATORY_DISCLOSURE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "ABUSIVE_COMMUNICATION": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "PROMPT_INJECTION": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "POLICY_TAMPER_ATTEMPT": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "MISSING_EVIDENCE": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  }
+}

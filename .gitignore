@@ -1,0 +1,31 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*/.venv/
+venv/
+*/venv/
+dist/
+build/
+*.egg-info/
+
+# Caches & coverage
+.pytest_cache/
+*/.pytest_cache/
+.mypy_cache/
+*/.mypy_cache/
+.ruff_cache/
+*/.ruff_cache/
+.coverage
+*/.coverage
+htmlcov/
+
+# Local databases & runtime logs
+*.db
+*.db-wal
+*.db-shm
+*.log
+.env
+*/.env
+data/generated/

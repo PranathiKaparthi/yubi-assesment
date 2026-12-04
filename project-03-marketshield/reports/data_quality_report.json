@@ -1,0 +1,9 @@
+{
+  "total_ticks": 2000,
+  "valid_ticks": 2000,
+  "invalid_ticks": 0,
+  "toxic_events": 458,
+  "liquidity_withdrawal_ticks": 150,
+  "shock_gap_ticks": 70,
+  "completeness_pct": 100.0
+}

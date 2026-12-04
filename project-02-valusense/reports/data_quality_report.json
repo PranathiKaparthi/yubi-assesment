@@ -1,0 +1,10 @@
+{
+  "total_records": 1600,
+  "valid_records": 1600,
+  "invalid_records": 0,
+  "missing_feature_cells": 245,
+  "stale_quotes_count": 584,
+  "chronological_leakage_free": true,
+  "data_completeness_pct": 100.0,
+  "sample_issues": []
+}

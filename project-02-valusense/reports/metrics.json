@@ -1,0 +1,443 @@
+{
+  "run_id": "valusense-sample-1796401508",
+  "data_source_label": "SYNTHETIC_ILLIQUID_BONDS",
+  "model_version": "valusense-hgbr-conformal-v1",
+  "data_version": "synthetic-illiquid-v1",
+  "data_quality": {
+    "total_records": 1600,
+    "valid_records": 1600,
+    "invalid_records": 0,
+    "missing_feature_cells": 245,
+    "stale_quotes_count": 584,
+    "chronological_leakage_free": true,
+    "data_completeness_pct": 100.0,
+    "sample_issues": []
+  },
+  "invariant_summary": {
+    "predictions_checked": 350,
+    "invariant_violations": 0,
+    "violations": []
+  },
+  "baseline_metrics": {
+    "evaluated_count": 350,
+    "mae": 2.2486,
+    "rmse": 4.5568,
+    "median_ae": 1.0015,
+    "mean_relative_error": 0.027225,
+    "r2": 0.636891
+  },
+  "ml_conformal_metrics_all_test": {
+    "evaluated_count": 350,
+    "mae": 2.0113,
+    "rmse": 4.1371,
+    "median_ae": 0.8842,
+    "mean_relative_error": 0.024404,
+    "r2": 0.700697,
+    "intervals": {
+      "80%": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.6829,
+        "calibration_error": 0.1171,
+        "mean_interval_width": 3.0758,
+        "interval_score": 13.8236
+      },
+      "90%": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.8,
+        "calibration_error": 0.1,
+        "mean_interval_width": 4.065,
+        "interval_score": 23.0369
+      },
+      "95%": {
+        "nominal_coverage": 0.95,
+        "empirical_coverage": 0.8714,
+        "calibration_error": 0.0786,
+        "mean_interval_width": 5.4477,
+        "interval_score": 38.4917
+      }
+    },
+    "mean_calibration_error": 0.0986,
+    "low_liquidity_mae": 2.1216,
+    "market_shock_mae": 11.3958,
+    "human_review_rate_pct": 64.0,
+    "ood_shock_recall": 1.0,
+    "ood_false_flags_in_normal": 36
+  },
+  "ml_conformal_metrics_exchangeable_in_dist": {
+    "evaluated_count": 279,
+    "mae": 0.9837,
+    "rmse": 1.2264,
+    "median_ae": 0.8247,
+    "mean_relative_error": 0.009958,
+    "r2": 0.790058,
+    "intervals": {
+      "80%": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.7384,
+        "calibration_error": 0.0616,
+        "mean_interval_width": 2.911,
+        "interval_score": 4.4099
+      },
+      "90%": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.8746,
+        "calibration_error": 0.0254,
+        "mean_interval_width": 3.8472,
+        "interval_score": 5.3184
+      },
+      "95%": {
+        "nominal_coverage": 0.95,
+        "empirical_coverage": 0.9498,
+        "calibration_error": 0.0002,
+        "mean_interval_width": 5.1558,
+        "interval_score": 6.1912
+      }
+    },
+    "mean_calibration_error": 0.0291,
+    "low_liquidity_mae": 1.0282,
+    "market_shock_mae": null,
+    "human_review_rate_pct": 54.84,
+    "ood_shock_recall": null,
+    "ood_false_flags_in_normal": 0
+  },
+  "operational_metrics": {
+    "fit_seconds": 0.9745,
+    "inference_seconds": 4.6847,
+    "throughput_bonds_per_sec": 74.71,
+    "avg_latency_ms": 13.385,
+    "peak_memory_mb": 3.36,
+    "cpu_utilization_pct": 97.0
+  },
+  "sample_predictions": [
+    {
+      "instrument_id": "TST-00000",
+      "observed_price": 72.0388,
+      "point_estimate": 84.0324,
+      "baseline_estimate": 86.3835,
+      "pi_95_lower": 81.333,
+      "pi_95_upper": 86.7318,
+      "is_ood": true,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00001",
+      "observed_price": 101.9909,
+      "point_estimate": 101.0088,
+      "baseline_estimate": 101.2746,
+      "pi_95_lower": 98.581,
+      "pi_95_upper": 103.4366,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00002",
+      "observed_price": 99.1419,
+      "point_estimate": 97.6731,
+      "baseline_estimate": 97.1937,
+      "pi_95_lower": 94.9936,
+      "pi_95_upper": 100.3527,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00003",
+      "observed_price": 98.1627,
+      "point_estimate": 99.1821,
+      "baseline_estimate": 99.5843,
+      "pi_95_lower": 96.0456,
+      "pi_95_upper": 102.3187,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00004",
+      "observed_price": 95.6474,
+      "point_estimate": 95.1198,
+      "baseline_estimate": 97.0288,
+      "pi_95_lower": 91.9357,
+      "pi_95_upper": 98.3039,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00005",
+      "observed_price": 97.5048,
+      "point_estimate": 98.5747,
+      "baseline_estimate": 98.461,
+      "pi_95_lower": 95.5097,
+      "pi_95_upper": 101.6398,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00006",
+      "observed_price": 97.8916,
+      "point_estimate": 98.9129,
+      "baseline_estimate": 98.8533,
+      "pi_95_lower": 95.5926,
+      "pi_95_upper": 102.2332,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00007",
+      "observed_price": 95.4696,
+      "point_estimate": 96.532,
+      "baseline_estimate": 97.8273,
+      "pi_95_lower": 93.3064,
+      "pi_95_upper": 99.7577,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00008",
+      "observed_price": 100.5177,
+      "point_estimate": 99.6596,
+      "baseline_estimate": 100.0738,
+      "pi_95_lower": 97.6941,
+      "pi_95_upper": 101.6252,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00009",
+      "observed_price": 95.5392,
+      "point_estimate": 96.7952,
+      "baseline_estimate": 97.0625,
+      "pi_95_lower": 93.5148,
+      "pi_95_upper": 100.0757,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00010",
+      "observed_price": 74.46,
+      "point_estimate": 89.2367,
+      "baseline_estimate": 90.7054,
+      "pi_95_lower": 85.3003,
+      "pi_95_upper": 93.173,
+      "is_ood": true,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00011",
+      "observed_price": 102.0133,
+      "point_estimate": 102.3996,
+      "baseline_estimate": 101.8793,
+      "pi_95_lower": 100.3471,
+      "pi_95_upper": 104.4521,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    },
+    {
+      "instrument_id": "TST-00012",
+      "observed_price": 95.7575,
+      "point_estimate": 97.3587,
+      "baseline_estimate": 97.6387,
+      "pi_95_lower": 94.1773,
+      "pi_95_upper": 100.5402,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00013",
+      "observed_price": 104.6776,
+      "point_estimate": 102.7217,
+      "baseline_estimate": 102.7592,
+      "pi_95_lower": 99.5852,
+      "pi_95_upper": 105.8583,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00014",
+      "observed_price": 98.9731,
+      "point_estimate": 99.0399,
+      "baseline_estimate": 98.6324,
+      "pi_95_lower": 95.8399,
+      "pi_95_upper": 102.2398,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00015",
+      "observed_price": 100.5469,
+      "point_estimate": 100.3917,
+      "baseline_estimate": 99.7485,
+      "pi_95_lower": 98.4261,
+      "pi_95_upper": 102.3572,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    },
+    {
+      "instrument_id": "TST-00016",
+      "observed_price": 100.0079,
+      "point_estimate": 99.9302,
+      "baseline_estimate": 98.8511,
+      "pi_95_lower": 96.5923,
+      "pi_95_upper": 103.2682,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00017",
+      "observed_price": 100.1848,
+      "point_estimate": 99.5294,
+      "baseline_estimate": 99.1882,
+      "pi_95_lower": 97.6508,
+      "pi_95_upper": 101.408,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    },
+    {
+      "instrument_id": "TST-00018",
+      "observed_price": 100.8789,
+      "point_estimate": 102.0216,
+      "baseline_estimate": 101.9046,
+      "pi_95_lower": 98.7138,
+      "pi_95_upper": 105.3294,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00019",
+      "observed_price": 94.9521,
+      "point_estimate": 95.7874,
+      "baseline_estimate": 96.2837,
+      "pi_95_lower": 93.3494,
+      "pi_95_upper": 98.2253,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00020",
+      "observed_price": 66.5288,
+      "point_estimate": 82.8342,
+      "baseline_estimate": 85.1155,
+      "pi_95_lower": 80.1348,
+      "pi_95_upper": 85.5335,
+      "is_ood": true,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00021",
+      "observed_price": 98.5774,
+      "point_estimate": 95.6245,
+      "baseline_estimate": 96.5609,
+      "pi_95_lower": 93.7458,
+      "pi_95_upper": 97.5031,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00022",
+      "observed_price": 97.5798,
+      "point_estimate": 98.1541,
+      "baseline_estimate": 98.3075,
+      "pi_95_lower": 96.1017,
+      "pi_95_upper": 100.2066,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    },
+    {
+      "instrument_id": "TST-00023",
+      "observed_price": 96.2517,
+      "point_estimate": 95.4447,
+      "baseline_estimate": 95.6006,
+      "pi_95_lower": 92.2309,
+      "pi_95_upper": 98.6584,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00024",
+      "observed_price": 101.2727,
+      "point_estimate": 100.0062,
+      "baseline_estimate": 99.2863,
+      "pi_95_lower": 98.1276,
+      "pi_95_upper": 101.8848,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    },
+    {
+      "instrument_id": "TST-00025",
+      "observed_price": 96.3784,
+      "point_estimate": 96.6745,
+      "baseline_estimate": 96.8589,
+      "pi_95_lower": 94.622,
+      "pi_95_upper": 98.727,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    },
+    {
+      "instrument_id": "TST-00026",
+      "observed_price": 95.6975,
+      "point_estimate": 99.2628,
+      "baseline_estimate": 99.1628,
+      "pi_95_lower": 95.9387,
+      "pi_95_upper": 102.5869,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00027",
+      "observed_price": 103.7323,
+      "point_estimate": 102.749,
+      "baseline_estimate": 102.6508,
+      "pi_95_lower": 100.7835,
+      "pi_95_upper": 104.7146,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00028",
+      "observed_price": 98.7107,
+      "point_estimate": 97.8429,
+      "baseline_estimate": 97.7976,
+      "pi_95_lower": 94.5049,
+      "pi_95_upper": 101.1808,
+      "is_ood": false,
+      "stale_quote": true,
+      "human_review_recommended": true
+    },
+    {
+      "instrument_id": "TST-00029",
+      "observed_price": 97.2209,
+      "point_estimate": 96.7776,
+      "baseline_estimate": 96.8534,
+      "pi_95_lower": 94.8989,
+      "pi_95_upper": 98.6562,
+      "is_ood": false,
+      "stale_quote": false,
+      "human_review_recommended": false
+    }
+  ]
+}

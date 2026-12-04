@@ -1,0 +1,9958 @@
+[
+  {
+    "tick": 0,
+    "regime": "NORMAL",
+    "fundamental_price": 100.0,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 1,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9914,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 2,
+    "regime": "NORMAL",
+    "fundamental_price": 99.981,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 3,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9612,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 4,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8701,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 5,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8288,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 6,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8676,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 7,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9851,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 8,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9741,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 9,
+    "regime": "NORMAL",
+    "fundamental_price": 99.928,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 10,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8222,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 11,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8158,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 12,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8951,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 13,
+    "regime": "NORMAL",
+    "fundamental_price": 99.901,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 14,
+    "regime": "NORMAL",
+    "fundamental_price": 99.894,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 15,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8655,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 16,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8642,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 17,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8686,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 18,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9461,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 19,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9322,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 20,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8733,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 21,
+    "regime": "NORMAL",
+    "fundamental_price": 99.825,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 22,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8207,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 23,
+    "regime": "NORMAL",
+    "fundamental_price": 99.783,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 24,
+    "regime": "NORMAL",
+    "fundamental_price": 99.832,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 25,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8741,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 26,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7638,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 27,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6375,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 28,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7576,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        12,
+        true
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 29,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7573,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 30,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7368,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 31,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8095,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 32,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7815,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 33,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7654,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 34,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8151,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 35,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8011,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 36,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8639,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 37,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8183,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 38,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8168,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 39,
+    "regime": "NORMAL",
+    "fundamental_price": 99.857,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 40,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7886,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 41,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8968,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 42,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7735,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 43,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8153,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 44,
+    "regime": "NORMAL",
+    "fundamental_price": 99.943,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 45,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8526,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 46,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8473,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 47,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8445,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 48,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9387,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 49,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9291,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 50,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8793,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 51,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8238,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 52,
+    "regime": "NORMAL",
+    "fundamental_price": 99.798,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 53,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7415,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 54,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8368,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 55,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8094,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 56,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8294,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 57,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7411,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 58,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5863,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 59,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4981,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 60,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5331,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 61,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5004,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 62,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5591,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 63,
+    "regime": "NORMAL",
+    "fundamental_price": 99.649,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 64,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5307,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 65,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6032,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 66,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4897,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 67,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4894,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 68,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5142,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 69,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5587,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 70,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4878,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 71,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3664,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 72,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3009,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 73,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2489,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 74,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2741,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 75,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2844,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 76,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2181,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 77,
+    "regime": "NORMAL",
+    "fundamental_price": 99.1516,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 78,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2559,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 79,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2375,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 80,
+    "regime": "NORMAL",
+    "fundamental_price": 99.1896,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 81,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2771,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 82,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2492,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 83,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2189,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 84,
+    "regime": "NORMAL",
+    "fundamental_price": 99.308,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 85,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2723,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 86,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2863,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 87,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3253,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 88,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3484,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 89,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3689,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 90,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3998,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 91,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3476,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 92,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2218,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 93,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2869,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 94,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3514,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 95,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4491,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 96,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4743,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 97,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4146,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 98,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4516,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 99,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4734,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 100,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5459,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 101,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5807,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 102,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5194,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 103,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5362,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 104,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4196,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 105,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3196,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 106,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4168,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 107,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4062,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 108,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3455,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 109,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3257,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 110,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2805,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 111,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2648,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 112,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3208,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 113,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3623,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 114,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4146,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 115,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5038,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 116,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4821,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 117,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5692,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 118,
+    "regime": "NORMAL",
+    "fundamental_price": 99.557,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 119,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5567,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 120,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6574,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 121,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6982,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 122,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6581,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 123,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6992,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 124,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7395,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 125,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7119,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 126,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7298,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 127,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7749,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 128,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7567,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 129,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7465,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 130,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7394,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 131,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7099,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 132,
+    "regime": "NORMAL",
+    "fundamental_price": 99.88,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 133,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8781,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 134,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8099,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 135,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7827,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 136,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7186,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 137,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6774,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 138,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6903,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 139,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7116,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 140,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7253,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 141,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6802,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 142,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6473,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 143,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7835,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 144,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8061,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 145,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8346,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 146,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8779,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 147,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8421,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 148,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8635,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 149,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8746,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 150,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7732,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 151,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6944,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 152,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7539,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 153,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8204,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 154,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7031,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 155,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7785,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 156,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8177,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 157,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8982,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 158,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8727,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 159,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8571,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 160,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9025,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 161,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8357,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 162,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8328,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 163,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7958,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 164,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7948,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 165,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8159,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 166,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7319,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 167,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8229,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 168,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8042,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 169,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7659,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 170,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7159,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 171,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7308,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 172,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6179,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 173,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6194,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 174,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5145,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 175,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5248,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 176,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4938,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 177,
+    "regime": "NORMAL",
+    "fundamental_price": 99.55,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 178,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5238,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 179,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5558,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 180,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5933,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 181,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6312,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 182,
+    "regime": "NORMAL",
+    "fundamental_price": 99.663,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 183,
+    "regime": "NORMAL",
+    "fundamental_price": 99.61,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        12,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 184,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5521,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 185,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5081,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 186,
+    "regime": "NORMAL",
+    "fundamental_price": 99.546,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 187,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4718,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 188,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3911,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 189,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4754,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 190,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4951,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 191,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4747,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        8,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 192,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5074,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 193,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4969,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 194,
+    "regime": "NORMAL",
+    "fundamental_price": 99.511,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 195,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6061,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 196,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6488,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 197,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5894,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 198,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5898,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 199,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6481,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 200,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5022,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 201,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4286,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 202,
+    "regime": "NORMAL",
+    "fundamental_price": 99.508,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 203,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5861,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 204,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6675,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 205,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7362,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 206,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7126,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 207,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7826,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 208,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9073,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 209,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8477,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 210,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7645,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 211,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7003,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 212,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7259,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 213,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8388,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 214,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7985,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 215,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7724,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 216,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7728,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 217,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6596,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 218,
+    "regime": "NORMAL",
+    "fundamental_price": 99.633,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 219,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5834,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 220,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6264,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 221,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6019,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 222,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4964,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 223,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4356,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 224,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5017,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 225,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6448,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 226,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6736,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 227,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6537,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 228,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5839,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 229,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4339,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 230,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4489,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 231,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3816,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 232,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3482,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 233,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3456,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 234,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3013,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 235,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3362,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 236,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3313,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 237,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3631,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 238,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3438,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 239,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3838,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 240,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3296,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 241,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4087,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 242,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3082,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 243,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2802,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 244,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3142,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 245,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2488,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 246,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3154,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 247,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2847,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 248,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2696,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 249,
+    "regime": "NORMAL",
+    "fundamental_price": 99.203,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 250,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2421,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 251,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3097,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 252,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3038,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 253,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2675,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 254,
+    "regime": "NORMAL",
+    "fundamental_price": 99.187,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 255,
+    "regime": "NORMAL",
+    "fundamental_price": 99.1596,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 256,
+    "regime": "NORMAL",
+    "fundamental_price": 99.1993,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 257,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2237,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 258,
+    "regime": "NORMAL",
+    "fundamental_price": 99.341,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 259,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2998,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 260,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3247,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 261,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2952,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 262,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3845,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 263,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2745,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 264,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2494,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 265,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2587,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 266,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2965,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 267,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2913,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 268,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3631,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 269,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3536,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 270,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4935,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 271,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4874,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 272,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4318,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        12,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 273,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4557,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        12,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 274,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4194,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 275,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4304,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 276,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4288,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 277,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4328,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 278,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5255,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 279,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6261,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 280,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6836,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 281,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6693,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 282,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6633,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 283,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6617,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 284,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6065,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 285,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6169,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 286,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6923,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 287,
+    "regime": "NORMAL",
+    "fundamental_price": 99.672,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 288,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5894,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 289,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6448,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 290,
+    "regime": "NORMAL",
+    "fundamental_price": 99.654,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 291,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5635,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 292,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5515,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 293,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6415,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 294,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6086,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 295,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5714,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 296,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5763,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 297,
+    "regime": "NORMAL",
+    "fundamental_price": 99.62,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 298,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7127,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 299,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6611,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 300,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5813,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 301,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6061,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 302,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5913,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 303,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5057,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 304,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4731,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 305,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5795,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 306,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6745,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 307,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6405,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 308,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7445,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 309,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7787,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 310,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8595,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 311,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9572,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 312,
+    "regime": "NORMAL",
+    "fundamental_price": 100.0298,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 313,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9542,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 314,
+    "regime": "NORMAL",
+    "fundamental_price": 99.9061,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 315,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8453,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 316,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7759,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 317,
+    "regime": "NORMAL",
+    "fundamental_price": 99.751,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 318,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7528,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 319,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7752,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 320,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7944,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 321,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8015,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 322,
+    "regime": "NORMAL",
+    "fundamental_price": 99.758,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 323,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6251,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 324,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5598,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 325,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5662,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 326,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4764,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 327,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4345,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 328,
+    "regime": "NORMAL",
+    "fundamental_price": 99.319,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 329,
+    "regime": "NORMAL",
+    "fundamental_price": 99.2973,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 330,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3413,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 331,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3788,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 332,
+    "regime": "NORMAL",
+    "fundamental_price": 99.3445,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 333,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4369,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 334,
+    "regime": "NORMAL",
+    "fundamental_price": 99.4423,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 335,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5125,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 336,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5447,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 337,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5404,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 338,
+    "regime": "NORMAL",
+    "fundamental_price": 99.5652,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 339,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6188,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 340,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6648,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 341,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6938,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 342,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8264,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 343,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7894,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 344,
+    "regime": "NORMAL",
+    "fundamental_price": 99.86,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 345,
+    "regime": "NORMAL",
+    "fundamental_price": 99.8158,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 346,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7398,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 347,
+    "regime": "NORMAL",
+    "fundamental_price": 99.6706,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        6,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 348,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7426,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 349,
+    "regime": "NORMAL",
+    "fundamental_price": 99.7523,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 350,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8232,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 351,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8157,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        12,
+        true
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 352,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8715,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 353,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.7925,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 354,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8778,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 355,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 100.0308,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 356,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.7883,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 357,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8465,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 358,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8371,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 359,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.7909,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 360,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8924,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 361,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.7433,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 362,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.7897,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 363,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.8987,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 364,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.7575,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 365,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.6633,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 366,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.6097,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 367,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.5746,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 368,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.4958,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 369,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.6143,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 370,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.5069,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 371,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.648,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 372,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.5617,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        4,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 373,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.6203,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 374,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.0691,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 375,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.9031,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 376,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.833,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 377,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.8663,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        6,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 378,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.0342,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 379,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.9761,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 380,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.7782,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 381,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.7665,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 382,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.6501,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 383,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.7802,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 384,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.88,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 385,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.9339,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 386,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.1423,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 387,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.1866,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 388,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 99.0081,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 389,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.9882,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 390,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.8131,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 391,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.7735,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 392,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.5504,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 393,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4454,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 394,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4968,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 395,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4107,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 396,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3862,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 397,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.235,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 398,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3198,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        8,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 399,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4229,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 400,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.5275,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 401,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.383,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 402,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3623,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 403,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3324,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 404,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3079,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 405,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.2073,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 406,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4571,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        12,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 407,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.5298,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 408,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3778,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 24,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 409,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4219,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 410,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.4312,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 411,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3585,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 412,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.3098,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 413,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.2611,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 414,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.1615,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 415,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.0407,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 416,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.1034,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 417,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 98.0086,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 418,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.9451,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 419,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.8439,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 420,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.9135,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 421,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.9798,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 422,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6823,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 423,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5403,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        4,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 424,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7227,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 425,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5521,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 426,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4579,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        5,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 427,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.2306,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 428,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5758,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 429,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3385,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 430,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3541,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        4,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 431,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5374,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 432,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3896,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 16,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 433,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.355,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 434,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4658,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 18,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 435,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4551,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 436,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3817,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 437,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.263,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 438,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3314,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 439,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3823,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        11,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 440,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4287,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 17,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 441,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6376,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 442,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6412,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 443,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.8338,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 21,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 444,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6391,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 445,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.9141,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 446,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6995,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 447,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5511,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 448,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3499,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        8,
+        true
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 449,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4101,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 450,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3772,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 451,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4341,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 452,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7791,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 453,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.9478,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 454,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7212,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 455,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5497,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 456,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6124,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 457,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.8066,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 458,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7608,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        6,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 459,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.6391,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 460,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7957,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 461,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.8368,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 462,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7556,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 463,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.7402,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 464,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.5632,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        10,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 465,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.3958,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 466,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4897,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 30,
+    "background_ask_depth": 15,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 467,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.4119,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 23,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 468,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 97.0934,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 469,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.9576,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 14,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 470,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.694,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 13,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 471,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.8082,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 11,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 472,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.6267,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        12,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ],
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        11,
+        true
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 473,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.3599,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 474,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.5876,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 475,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.2072,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 18,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 476,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.3339,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 11,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 477,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.2272,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 478,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.4198,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 479,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.073,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        12,
+        true
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 480,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0172,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 29,
+    "background_ask_depth": 29,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 481,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.1934,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 22,
+    "background_ask_depth": 13,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 482,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.8405,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 26,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 483,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.7089,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 484,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.8236,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        7,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 16,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 485,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.8782,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        4,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 10,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 486,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.9094,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        8,
+        true
+      ]
+    ],
+    "background_bid_depth": 27,
+    "background_ask_depth": 12,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 487,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.7878,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        8,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        4,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 20,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 488,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.8196,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        6,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 21,
+    "background_ask_depth": 26,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 489,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0278,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 19,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 490,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.05,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 14,
+    "background_ask_depth": 22,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 491,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 95.8588,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ],
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        9,
+        true
+      ]
+    ],
+    "background_bid_depth": 10,
+    "background_ask_depth": 27,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 492,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0352,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        5,
+        false
+      ]
+    ],
+    "background_bid_depth": 12,
+    "background_ask_depth": 19,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 493,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0898,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 23,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 494,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.035,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        1,
+        false
+      ]
+    ],
+    "background_bid_depth": 15,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 495,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0812,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        5,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ],
+      [
+        "NOISE_TAKER",
+        "BUY",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 496,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0189,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "BUY",
+        8,
+        true
+      ],
+      [
+        "NOISE_TAKER",
+        "SELL",
+        3,
+        false
+      ]
+    ],
+    "background_bid_depth": 25,
+    "background_ask_depth": 24,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 497,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.1444,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "SELL",
+        2,
+        false
+      ]
+    ],
+    "background_bid_depth": 28,
+    "background_ask_depth": 28,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 498,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.105,
+    "taker_arrivals": [
+      [
+        "INFORMED_TOXIC",
+        "SELL",
+        7,
+        true
+      ]
+    ],
+    "background_bid_depth": 17,
+    "background_ask_depth": 30,
+    "liquidity_withdrawn": false
+  },
+  {
+    "tick": 499,
+    "regime": "TOXIC_INFORMED_BURST",
+    "fundamental_price": 96.0245,
+    "taker_arrivals": [
+      [
+        "NOISE_TAKER",
+        "BUY",
+        6,
+        false
+      ]
+    ],
+    "background_bid_depth": 20,
+    "background_ask_depth": 25,
+    "liquidity_withdrawn": false
+  }
+]

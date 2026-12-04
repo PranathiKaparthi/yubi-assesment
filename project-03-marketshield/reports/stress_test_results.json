@@ -1,0 +1,28 @@
+[
+  {
+    "workload_name": "sim_2000_ticks",
+    "ticks": 2000,
+    "fills": 2645,
+    "invariant_violations": 0,
+    "elapsed_seconds": 3.7342,
+    "throughput_ticks_per_sec": 535.59,
+    "peak_memory_mb": 18.48,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.13",
+    "cpu_cores_logical": 8,
+    "ram_total_gb": 15.29
+  },
+  {
+    "workload_name": "sim_20000_ticks",
+    "ticks": 20000,
+    "fills": 28064,
+    "invariant_violations": 0,
+    "elapsed_seconds": 59.7944,
+    "throughput_ticks_per_sec": 334.48,
+    "peak_memory_mb": 191.18,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.13",
+    "cpu_cores_logical": 8,
+    "ram_total_gb": 15.29
+  }
+]

@@ -1,0 +1,8 @@
+workload_name,mode,calls,median_seconds,throughput_calls_per_sec,peak_memory_mb,speedup_vs_baseline,os,python_version,cpu_cores_logical,ram_total_gb
+persisted_500,baseline_sequential,500,21.8676,22.86,2.17,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+persisted_500,optimized_batched,500,6.5169,76.72,4.58,3.356,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+persisted_1500,baseline_sequential,1500,75.6668,19.82,6.47,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+persisted_1500,optimized_batched,1500,20.565,72.94,9.01,3.679,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+burst_5000_inmemory,optimized_batched,5000,18.2045,274.66,24.77,,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+streaming_100000,bounded_streaming_6w,100000,63.931,1564.19,76.28,,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+streaming_1000000,bounded_streaming_6w,1000000,479.755,2084.4,76.29,,Windows-11-10.0.26300-SP0,3.12.13,8,15.29

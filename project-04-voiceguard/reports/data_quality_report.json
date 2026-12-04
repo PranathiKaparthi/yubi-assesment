@@ -1,0 +1,13 @@
+{
+  "total_records": 416,
+  "valid_records": 416,
+  "invalid_records": 0,
+  "duplicate_call_ids": 0,
+  "empty_transcripts": 0,
+  "invalid_speaker_roles": 0,
+  "invalid_timestamps": 0,
+  "malformed_records": 0,
+  "nan_or_inf_metadata": 0,
+  "data_completeness_pct": 100.0,
+  "sample_issues": []
+}

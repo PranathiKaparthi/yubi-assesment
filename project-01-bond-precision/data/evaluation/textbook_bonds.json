@@ -1,0 +1,63 @@
+[
+  {
+    "instrument_id": "TB-PAR-SEMI-001",
+    "face_value": "1000.00",
+    "coupon_rate": "0.06",
+    "issue_date": "2024-01-15",
+    "settlement_date": "2025-01-15",
+    "maturity_date": "2028-01-15",
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar_id": "NONE",
+    "stub_type": "NONE",
+    "yield_to_maturity": 0.06,
+    "expected_clean_price": 1000.0,
+    "note": "At-par bond on coupon date: clean price == face value, accrued == 0."
+  },
+  {
+    "instrument_id": "TB-ZERO-ANN-002",
+    "face_value": "1000.00",
+    "coupon_rate": "0.0",
+    "issue_date": "2024-01-01",
+    "settlement_date": "2025-01-01",
+    "maturity_date": "2030-01-01",
+    "frequency": 0,
+    "day_count": "ACT/365_FIXED",
+    "business_day_convention": "UNADJUSTED",
+    "calendar_id": "NONE",
+    "stub_type": "NONE",
+    "yield_to_maturity": 0.08,
+    "note": "5-year zero-coupon bond (365-day fixed basis)."
+  },
+  {
+    "instrument_id": "TB-STUB-SHORT-FRONT-003",
+    "face_value": "100000.00",
+    "coupon_rate": "0.075",
+    "issue_date": "2025-03-01",
+    "settlement_date": "2025-04-15",
+    "maturity_date": "2028-06-30",
+    "frequency": 2,
+    "day_count": "ACT/ACT_ICMA",
+    "business_day_convention": "MODIFIED_FOLLOWING",
+    "calendar_id": "IN_RBI",
+    "stub_type": "SHORT_FRONT",
+    "yield_to_maturity": 0.071,
+    "note": "Short front stub with IN_RBI calendar and Modified Following."
+  },
+  {
+    "instrument_id": "TB-LEAP-ISDA-004",
+    "face_value": "1000.00",
+    "coupon_rate": "0.05",
+    "issue_date": "2024-02-29",
+    "settlement_date": "2024-08-29",
+    "maturity_date": "2027-02-28",
+    "frequency": 2,
+    "day_count": "ACT/ACT_ISDA",
+    "business_day_convention": "FOLLOWING",
+    "calendar_id": "US_SIFMA",
+    "stub_type": "NONE",
+    "yield_to_maturity": 0.048,
+    "note": "Leap-day issue date under ACT/ACT ISDA."
+  }
+]

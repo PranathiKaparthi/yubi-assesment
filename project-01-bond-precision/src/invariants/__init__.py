@@ -1,0 +1,1 @@
+"""BondPrecision invariant checks."""

@@ -1,0 +1,1132 @@
+[
+  {
+    "account_id": "ACC-001",
+    "client_name": "Conservative Client 001",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-002",
+    "client_name": "Moderate Client 002",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 4,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-003",
+    "client_name": "Aggressive Client 003",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-004",
+    "client_name": "Restricted Concentration Client 004",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-005",
+    "client_name": "High-Liquidity Client 005",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-006",
+    "client_name": "Conservative Client 006",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-007",
+    "client_name": "Moderate Client 007",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 4,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-008",
+    "client_name": "Aggressive Client 008",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-009",
+    "client_name": "Restricted Concentration Client 009",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-010",
+    "client_name": "High-Liquidity Client 010",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-011",
+    "client_name": "Conservative Client 011",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-012",
+    "client_name": "Moderate Client 012",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 7,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-013",
+    "client_name": "Aggressive Client 013",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-014",
+    "client_name": "Restricted Concentration Client 014",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-015",
+    "client_name": "High-Liquidity Client 015",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-016",
+    "client_name": "Conservative Client 016",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 2,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-017",
+    "client_name": "Moderate Client 017",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 4,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-018",
+    "client_name": "Aggressive Client 018",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-019",
+    "client_name": "Restricted Concentration Client 019",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-020",
+    "client_name": "High-Liquidity Client 020",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-021",
+    "client_name": "Conservative Client 021",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 2,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-022",
+    "client_name": "Moderate Client 022",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 7,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-023",
+    "client_name": "Aggressive Client 023",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-024",
+    "client_name": "Restricted Concentration Client 024",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-025",
+    "client_name": "High-Liquidity Client 025",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-026",
+    "client_name": "Conservative Client 026",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-027",
+    "client_name": "Moderate Client 027",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 7,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-028",
+    "client_name": "Aggressive Client 028",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 20,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-029",
+    "client_name": "Restricted Concentration Client 029",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-030",
+    "client_name": "High-Liquidity Client 030",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-031",
+    "client_name": "Conservative Client 031",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 3,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-032",
+    "client_name": "Moderate Client 032",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-033",
+    "client_name": "Aggressive Client 033",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-034",
+    "client_name": "Restricted Concentration Client 034",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-035",
+    "client_name": "High-Liquidity Client 035",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-036",
+    "client_name": "Conservative Client 036",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 2,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-037",
+    "client_name": "Moderate Client 037",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 4,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-038",
+    "client_name": "Aggressive Client 038",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 15,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-039",
+    "client_name": "Restricted Concentration Client 039",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-040",
+    "client_name": "High-Liquidity Client 040",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-041",
+    "client_name": "Conservative Client 041",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 3,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-042",
+    "client_name": "Moderate Client 042",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 7,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-043",
+    "client_name": "Aggressive Client 043",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-044",
+    "client_name": "Restricted Concentration Client 044",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-045",
+    "client_name": "High-Liquidity Client 045",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "1000000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-046",
+    "client_name": "Conservative Client 046",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 3,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.3,
+    "min_cash_weight": 0.15,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.2,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.25,
+      "GOLD_ETF": 0.05,
+      "TBILL_LIQ": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-047",
+    "client_name": "Moderate Client 047",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 7,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.6,
+    "min_cash_weight": 0.05,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.25,
+      "EQ_TECH": 0.15,
+      "EQ_EM": 0.1,
+      "BOND_GOVT": 0.2,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-048",
+    "client_name": "Aggressive Client 048",
+    "risk_profile": "AGGRESSIVE",
+    "investment_horizon_years": 10,
+    "initial_cash": "500000",
+    "max_equity_weight": 0.85,
+    "min_cash_weight": 0.03,
+    "max_single_asset_weight": 0.3,
+    "restricted_assets": [
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.3,
+      "EQ_TECH": 0.3,
+      "EQ_EM": 0.15,
+      "BOND_HY": 0.1,
+      "GOLD_ETF": 0.1
+    }
+  },
+  {
+    "account_id": "ACC-049",
+    "client_name": "Restricted Concentration Client 049",
+    "risk_profile": "MODERATE",
+    "investment_horizon_years": 5,
+    "initial_cash": "250000",
+    "max_equity_weight": 0.5,
+    "min_cash_weight": 0.1,
+    "max_single_asset_weight": 0.15,
+    "restricted_assets": [
+      "EQ_TECH",
+      "BOND_HY",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "EQ_EM": 0.15,
+      "BOND_GOVT": 0.15,
+      "BOND_CORP_IG": 0.15,
+      "GOLD_ETF": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  },
+  {
+    "account_id": "ACC-050",
+    "client_name": "High-Liquidity Client 050",
+    "risk_profile": "CONSERVATIVE",
+    "investment_horizon_years": 1,
+    "initial_cash": "100000",
+    "max_equity_weight": 0.2,
+    "min_cash_weight": 0.3,
+    "max_single_asset_weight": 0.25,
+    "restricted_assets": [
+      "BOND_HY",
+      "EQ_TECH",
+      "EQ_EM",
+      "ALT_ILLIQ"
+    ],
+    "allow_illiquid": false,
+    "target_weights": {
+      "EQ_LARGE": 0.15,
+      "BOND_GOVT": 0.25,
+      "BOND_CORP_IG": 0.15,
+      "TBILL_LIQ": 0.15
+    }
+  }
+]

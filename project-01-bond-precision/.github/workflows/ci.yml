@@ -1,0 +1,33 @@
+name: BondPrecision CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.13"
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.lock
+      - name: Lint and typecheck
+        run: |
+          ruff check src tests data benchmarks
+          mypy src
+      - name: Run tests with coverage
+        run: |
+          coverage run --source=src -m pytest --junitxml=reports/test_results.xml
+          coverage json -o reports/coverage.json
+          coverage report --fail-under=85
+      - name: Smoke evaluation (<180s)
+        run: python -m src.main run
+      - name: Build Docker image
+        run: docker build -t bond-precision:ci .

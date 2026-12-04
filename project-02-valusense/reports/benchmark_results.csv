@@ -1,0 +1,3 @@
+workload_name,test_bonds,fit_seconds,inference_seconds,throughput_bonds_per_sec,peak_memory_mb,os,python_version,cpu_cores_logical,ram_total_gb
+infer_350_bonds,350,0.481,1.8902,185.16,3.36,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+infer_3500_bonds,3500,0.6624,25.0181,139.9,31.26,Windows-11-10.0.26300-SP0,3.12.13,8,15.29

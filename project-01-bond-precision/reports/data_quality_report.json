@@ -1,0 +1,11 @@
+{
+  "total_records": 204,
+  "valid_records": 204,
+  "invalid_records": 0,
+  "duplicate_instrument_ids": 0,
+  "missing_fields": 0,
+  "invalid_dates": 0,
+  "invalid_numeric": 0,
+  "data_completeness_pct": 100.0,
+  "sample_issues": []
+}

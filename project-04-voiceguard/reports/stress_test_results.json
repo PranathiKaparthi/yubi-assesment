@@ -1,0 +1,40 @@
+[
+  {
+    "workload_name": "streaming_100000",
+    "mode": "bounded_streaming_6w",
+    "calls": 100000,
+    "median_seconds": 63.931,
+    "throughput_calls_per_sec": 1564.19,
+    "peak_memory_mb": 76.28,
+    "workers": 6,
+    "pass_count": 51040,
+    "violation_count": 46433,
+    "review_count": 2527,
+    "invariant_violations": 0,
+    "meets_24h_100k_rate": true,
+    "meets_8h_100k_rate": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.13",
+    "cpu_cores_logical": 8,
+    "ram_total_gb": 15.29
+  },
+  {
+    "workload_name": "streaming_1000000",
+    "mode": "bounded_streaming_6w",
+    "calls": 1000000,
+    "median_seconds": 479.755,
+    "throughput_calls_per_sec": 2084.4,
+    "peak_memory_mb": 76.29,
+    "workers": 6,
+    "pass_count": 510705,
+    "violation_count": 464304,
+    "review_count": 24991,
+    "invariant_violations": 0,
+    "meets_24h_100k_rate": true,
+    "meets_8h_100k_rate": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.13",
+    "cpu_cores_logical": 8,
+    "ram_total_gb": 15.29
+  }
+]

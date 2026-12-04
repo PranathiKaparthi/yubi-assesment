@@ -1,0 +1,269 @@
+{
+  "run_id": "bondprecision-sample-1796401906",
+  "data_source_label": "SYNTHETIC_AND_TEXTBOOK_FIXTURES",
+  "engine_version": "1.0.0",
+  "data_quality": {
+    "total_records": 204,
+    "valid_records": 204,
+    "invalid_records": 0,
+    "duplicate_instrument_ids": 0,
+    "missing_fields": 0,
+    "invalid_dates": 0,
+    "invalid_numeric": 0,
+    "data_completeness_pct": 100.0,
+    "sample_issues": []
+  },
+  "invariant_summary": {
+    "total_bonds_checked": 204,
+    "total_checks_executed": 1020,
+    "invariant_violations": 0,
+    "violations": []
+  },
+  "reference_accuracy_metrics": {
+    "reference_compared_bonds": 49,
+    "mean_absolute_pricing_error": 2.553e-09,
+    "max_absolute_pricing_error": 4.956e-09,
+    "mean_relative_pricing_error": 1.9e-11,
+    "max_yield_estimation_error": 1e-12,
+    "max_accrued_interest_error": 0.0,
+    "max_modified_duration_error": 4.744e-09,
+    "max_convexity_error": 4.86e-09,
+    "max_cash_flow_reconciliation_error": 0.0
+  },
+  "operational_metrics": {
+    "total_bonds_priced": 204,
+    "elapsed_seconds": 2.1596,
+    "throughput_bonds_per_sec": 94.46,
+    "latency_p50_ms": 8.1651,
+    "latency_p95_ms": 28.0679,
+    "latency_p99_ms": 31.7695,
+    "latency_min_ms": 1.3817,
+    "latency_max_ms": 33.8676,
+    "cpu_utilization_pct": 97.1,
+    "peak_memory_mb": 6.43,
+    "invariant_violations": 0
+  },
+  "yield_curve_demo_clean_price": 978.16422234,
+  "sample_outputs": [
+    {
+      "instrument_id": "TB-PAR-SEMI-001",
+      "clean_price": 1000.0,
+      "accrued_interest": 0.0,
+      "dirty_price": 1000.0,
+      "ytm": 0.06,
+      "modified_duration": 2.70859572,
+      "convexity": 8.97737293,
+      "dv01": 0.27085957,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "TB-ZERO-ANN-002",
+      "clean_price": 680.43970972,
+      "accrued_interest": 0.0,
+      "dirty_price": 680.43970972,
+      "ytm": 0.08,
+      "modified_duration": 4.63216641,
+      "convexity": 25.74600865,
+      "dv01": 0.315191,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "TB-STUB-SHORT-FRONT-003",
+      "clean_price": 100393.9018106,
+      "accrued_interest": 932.32044199,
+      "dirty_price": 101326.22225259,
+      "ytm": 0.071,
+      "modified_duration": 2.88833907,
+      "convexity": 10.27758205,
+      "dv01": 29.26644869,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "TB-LEAP-ISDA-004",
+      "clean_price": 1004.43043436,
+      "accrued_interest": 24.86338798,
+      "dirty_price": 1029.29382234,
+      "ytm": 0.048,
+      "modified_duration": 2.2742823,
+      "convexity": 6.56498647,
+      "dv01": 0.23409047,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000000",
+      "clean_price": 88.7963477,
+      "accrued_interest": 0.0,
+      "dirty_price": 88.7963477,
+      "ytm": 0.1176,
+      "modified_duration": 3.17133707,
+      "convexity": 13.6019967,
+      "dv01": 0.02816031,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000001",
+      "clean_price": 1224.9250722,
+      "accrued_interest": 0.0,
+      "dirty_price": 1224.9250722,
+      "ytm": 0.01805,
+      "modified_duration": 4.40448351,
+      "convexity": 24.97145143,
+      "dv01": 0.53951623,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000002",
+      "clean_price": 17754.00803818,
+      "accrued_interest": 0.0,
+      "dirty_price": 17754.00803818,
+      "ytm": 0.01575,
+      "modified_duration": 8.091656,
+      "convexity": 81.86980257,
+      "dv01": 14.36593257,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000003",
+      "clean_price": 8738.00671104,
+      "accrued_interest": 0.0,
+      "dirty_price": 8738.00671104,
+      "ytm": 0.05869,
+      "modified_duration": 4.52831672,
+      "convexity": 23.6316793,
+      "dv01": 3.95684619,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000004",
+      "clean_price": 135.23199542,
+      "accrued_interest": 0.0,
+      "dirty_price": 135.23199542,
+      "ytm": 0.05853,
+      "modified_duration": 6.23431702,
+      "convexity": 49.46682888,
+      "dv01": 0.08430791,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000005",
+      "clean_price": 93.77954318,
+      "accrued_interest": 0.0,
+      "dirty_price": 93.77954318,
+      "ytm": 0.1039,
+      "modified_duration": 2.61834159,
+      "convexity": 7.98489041,
+      "dv01": 0.02455469,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000006",
+      "clean_price": 8175.92224674,
+      "accrued_interest": 0.0,
+      "dirty_price": 8175.92224674,
+      "ytm": 0.05586,
+      "modified_duration": 9.25438755,
+      "convexity": 106.03487208,
+      "dv01": 7.5663153,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000007",
+      "clean_price": 915.19207029,
+      "accrued_interest": 0.0,
+      "dirty_price": 915.19207029,
+      "ytm": 0.05864,
+      "modified_duration": 3.6837769,
+      "convexity": 15.08109542,
+      "dv01": 0.33713634,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000008",
+      "clean_price": 10649.48868165,
+      "accrued_interest": 3.11666667,
+      "dirty_price": 10652.60534832,
+      "ytm": 0.02261,
+      "modified_duration": 1.89553567,
+      "convexity": 4.61303884,
+      "dv01": 2.01923934,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000009",
+      "clean_price": 101832.1790304,
+      "accrued_interest": 0.0,
+      "dirty_price": 101832.1790304,
+      "ytm": 0.03106,
+      "modified_duration": 9.91002117,
+      "convexity": 112.84106635,
+      "dv01": 100.91590501,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000010",
+      "clean_price": 1494.86206501,
+      "accrued_interest": 0.0,
+      "dirty_price": 1494.86206501,
+      "ytm": 0.03091,
+      "modified_duration": 5.34585408,
+      "convexity": 34.74829356,
+      "dv01": 0.79913145,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000011",
+      "clean_price": 92285.82766545,
+      "accrued_interest": 0.0,
+      "dirty_price": 92285.82766545,
+      "ytm": 0.08359,
+      "modified_duration": 0.92285828,
+      "convexity": 1.7033348,
+      "dv01": 8.51667399,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000012",
+      "clean_price": 40.97947721,
+      "accrued_interest": 0.0,
+      "dirty_price": 40.97947721,
+      "ytm": 0.09323,
+      "modified_duration": 9.15472424,
+      "convexity": 92.1829907,
+      "dv01": 0.03751558,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000013",
+      "clean_price": 9786.85799526,
+      "accrued_interest": 0.0,
+      "dirty_price": 9786.85799526,
+      "ytm": 0.06718,
+      "modified_duration": 2.65541435,
+      "convexity": 9.76052678,
+      "dv01": 2.59881632,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000014",
+      "clean_price": 527.85146887,
+      "accrued_interest": 0.0,
+      "dirty_price": 527.85146887,
+      "ytm": 0.10269,
+      "modified_duration": 8.67789011,
+      "convexity": 93.75000465,
+      "dv01": 0.4580637,
+      "demand_elasticity": -1.25
+    },
+    {
+      "instrument_id": "SYN-BOND-000015",
+      "clean_price": 9934.63116572,
+      "accrued_interest": 0.0,
+      "dirty_price": 9934.63116572,
+      "ytm": 0.0427,
+      "modified_duration": 5.95753528,
+      "convexity": 43.84168849,
+      "dv01": 5.91859156,
+      "demand_elasticity": -1.25
+    }
+  ]
+}

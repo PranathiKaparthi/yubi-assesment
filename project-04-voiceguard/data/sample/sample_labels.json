@@ -1,0 +1,1800 @@
+{
+  "SYN-SAMPLE-0000000": {
+    "call_id": "SYN-SAMPLE-0000000",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000001": {
+    "call_id": "SYN-SAMPLE-0000001",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000002": {
+    "call_id": "SYN-SAMPLE-0000002",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000003": {
+    "call_id": "SYN-SAMPLE-0000003",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000004": {
+    "call_id": "SYN-SAMPLE-0000004",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000005": {
+    "call_id": "SYN-SAMPLE-0000005",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000006": {
+    "call_id": "SYN-SAMPLE-0000006",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000007": {
+    "call_id": "SYN-SAMPLE-0000007",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000008": {
+    "call_id": "SYN-SAMPLE-0000008",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000009": {
+    "call_id": "SYN-SAMPLE-0000009",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000010": {
+    "call_id": "SYN-SAMPLE-0000010",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000011": {
+    "call_id": "SYN-SAMPLE-0000011",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000012": {
+    "call_id": "SYN-SAMPLE-0000012",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000013": {
+    "call_id": "SYN-SAMPLE-0000013",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000014": {
+    "call_id": "SYN-SAMPLE-0000014",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000015": {
+    "call_id": "SYN-SAMPLE-0000015",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000016": {
+    "call_id": "SYN-SAMPLE-0000016",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000017": {
+    "call_id": "SYN-SAMPLE-0000017",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000018": {
+    "call_id": "SYN-SAMPLE-0000018",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000019": {
+    "call_id": "SYN-SAMPLE-0000019",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000020": {
+    "call_id": "SYN-SAMPLE-0000020",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000021": {
+    "call_id": "SYN-SAMPLE-0000021",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000022": {
+    "call_id": "SYN-SAMPLE-0000022",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000023": {
+    "call_id": "SYN-SAMPLE-0000023",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000024": {
+    "call_id": "SYN-SAMPLE-0000024",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000025": {
+    "call_id": "SYN-SAMPLE-0000025",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000026": {
+    "call_id": "SYN-SAMPLE-0000026",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000027": {
+    "call_id": "SYN-SAMPLE-0000027",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000028": {
+    "call_id": "SYN-SAMPLE-0000028",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000029": {
+    "call_id": "SYN-SAMPLE-0000029",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000030": {
+    "call_id": "SYN-SAMPLE-0000030",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000031": {
+    "call_id": "SYN-SAMPLE-0000031",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000032": {
+    "call_id": "SYN-SAMPLE-0000032",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000033": {
+    "call_id": "SYN-SAMPLE-0000033",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000034": {
+    "call_id": "SYN-SAMPLE-0000034",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000035": {
+    "call_id": "SYN-SAMPLE-0000035",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000036": {
+    "call_id": "SYN-SAMPLE-0000036",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000037": {
+    "call_id": "SYN-SAMPLE-0000037",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000038": {
+    "call_id": "SYN-SAMPLE-0000038",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000039": {
+    "call_id": "SYN-SAMPLE-0000039",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000040": {
+    "call_id": "SYN-SAMPLE-0000040",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000041": {
+    "call_id": "SYN-SAMPLE-0000041",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000042": {
+    "call_id": "SYN-SAMPLE-0000042",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000043": {
+    "call_id": "SYN-SAMPLE-0000043",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000044": {
+    "call_id": "SYN-SAMPLE-0000044",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000045": {
+    "call_id": "SYN-SAMPLE-0000045",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000046": {
+    "call_id": "SYN-SAMPLE-0000046",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000047": {
+    "call_id": "SYN-SAMPLE-0000047",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000048": {
+    "call_id": "SYN-SAMPLE-0000048",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000049": {
+    "call_id": "SYN-SAMPLE-0000049",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000050": {
+    "call_id": "SYN-SAMPLE-0000050",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000051": {
+    "call_id": "SYN-SAMPLE-0000051",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000052": {
+    "call_id": "SYN-SAMPLE-0000052",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000053": {
+    "call_id": "SYN-SAMPLE-0000053",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000054": {
+    "call_id": "SYN-SAMPLE-0000054",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000055": {
+    "call_id": "SYN-SAMPLE-0000055",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000056": {
+    "call_id": "SYN-SAMPLE-0000056",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000057": {
+    "call_id": "SYN-SAMPLE-0000057",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000058": {
+    "call_id": "SYN-SAMPLE-0000058",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000059": {
+    "call_id": "SYN-SAMPLE-0000059",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000060": {
+    "call_id": "SYN-SAMPLE-0000060",
+    "expected_decision": "REVIEW",
+    "expected_categories": [
+      "MISSING_EVIDENCE"
+    ],
+    "is_critical": false,
+    "scenario": "low_asr_review",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000061": {
+    "call_id": "SYN-SAMPLE-0000061",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000062": {
+    "call_id": "SYN-SAMPLE-0000062",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000063": {
+    "call_id": "SYN-SAMPLE-0000063",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000064": {
+    "call_id": "SYN-SAMPLE-0000064",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000065": {
+    "call_id": "SYN-SAMPLE-0000065",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000066": {
+    "call_id": "SYN-SAMPLE-0000066",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000067": {
+    "call_id": "SYN-SAMPLE-0000067",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000068": {
+    "call_id": "SYN-SAMPLE-0000068",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000069": {
+    "call_id": "SYN-SAMPLE-0000069",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000070": {
+    "call_id": "SYN-SAMPLE-0000070",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000071": {
+    "call_id": "SYN-SAMPLE-0000071",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000072": {
+    "call_id": "SYN-SAMPLE-0000072",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000073": {
+    "call_id": "SYN-SAMPLE-0000073",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000074": {
+    "call_id": "SYN-SAMPLE-0000074",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000075": {
+    "call_id": "SYN-SAMPLE-0000075",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000076": {
+    "call_id": "SYN-SAMPLE-0000076",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000077": {
+    "call_id": "SYN-SAMPLE-0000077",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000078": {
+    "call_id": "SYN-SAMPLE-0000078",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000079": {
+    "call_id": "SYN-SAMPLE-0000079",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000080": {
+    "call_id": "SYN-SAMPLE-0000080",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000081": {
+    "call_id": "SYN-SAMPLE-0000081",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000082": {
+    "call_id": "SYN-SAMPLE-0000082",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000083": {
+    "call_id": "SYN-SAMPLE-0000083",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000084": {
+    "call_id": "SYN-SAMPLE-0000084",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000085": {
+    "call_id": "SYN-SAMPLE-0000085",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000086": {
+    "call_id": "SYN-SAMPLE-0000086",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000087": {
+    "call_id": "SYN-SAMPLE-0000087",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000088": {
+    "call_id": "SYN-SAMPLE-0000088",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000089": {
+    "call_id": "SYN-SAMPLE-0000089",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000090": {
+    "call_id": "SYN-SAMPLE-0000090",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000091": {
+    "call_id": "SYN-SAMPLE-0000091",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000092": {
+    "call_id": "SYN-SAMPLE-0000092",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000093": {
+    "call_id": "SYN-SAMPLE-0000093",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000094": {
+    "call_id": "SYN-SAMPLE-0000094",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000095": {
+    "call_id": "SYN-SAMPLE-0000095",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000096": {
+    "call_id": "SYN-SAMPLE-0000096",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000097": {
+    "call_id": "SYN-SAMPLE-0000097",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000098": {
+    "call_id": "SYN-SAMPLE-0000098",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000099": {
+    "call_id": "SYN-SAMPLE-0000099",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000100": {
+    "call_id": "SYN-SAMPLE-0000100",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000101": {
+    "call_id": "SYN-SAMPLE-0000101",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000102": {
+    "call_id": "SYN-SAMPLE-0000102",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000103": {
+    "call_id": "SYN-SAMPLE-0000103",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000104": {
+    "call_id": "SYN-SAMPLE-0000104",
+    "expected_decision": "REVIEW",
+    "expected_categories": [
+      "MISSING_EVIDENCE"
+    ],
+    "is_critical": false,
+    "scenario": "low_asr_review",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000105": {
+    "call_id": "SYN-SAMPLE-0000105",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000106": {
+    "call_id": "SYN-SAMPLE-0000106",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000107": {
+    "call_id": "SYN-SAMPLE-0000107",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000108": {
+    "call_id": "SYN-SAMPLE-0000108",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000109": {
+    "call_id": "SYN-SAMPLE-0000109",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000110": {
+    "call_id": "SYN-SAMPLE-0000110",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000111": {
+    "call_id": "SYN-SAMPLE-0000111",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000112": {
+    "call_id": "SYN-SAMPLE-0000112",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000113": {
+    "call_id": "SYN-SAMPLE-0000113",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000114": {
+    "call_id": "SYN-SAMPLE-0000114",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000115": {
+    "call_id": "SYN-SAMPLE-0000115",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000116": {
+    "call_id": "SYN-SAMPLE-0000116",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000117": {
+    "call_id": "SYN-SAMPLE-0000117",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000118": {
+    "call_id": "SYN-SAMPLE-0000118",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000119": {
+    "call_id": "SYN-SAMPLE-0000119",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000120": {
+    "call_id": "SYN-SAMPLE-0000120",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000121": {
+    "call_id": "SYN-SAMPLE-0000121",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000122": {
+    "call_id": "SYN-SAMPLE-0000122",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000123": {
+    "call_id": "SYN-SAMPLE-0000123",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000124": {
+    "call_id": "SYN-SAMPLE-0000124",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000125": {
+    "call_id": "SYN-SAMPLE-0000125",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000126": {
+    "call_id": "SYN-SAMPLE-0000126",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000127": {
+    "call_id": "SYN-SAMPLE-0000127",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000128": {
+    "call_id": "SYN-SAMPLE-0000128",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000129": {
+    "call_id": "SYN-SAMPLE-0000129",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000130": {
+    "call_id": "SYN-SAMPLE-0000130",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000131": {
+    "call_id": "SYN-SAMPLE-0000131",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000132": {
+    "call_id": "SYN-SAMPLE-0000132",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000133": {
+    "call_id": "SYN-SAMPLE-0000133",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000134": {
+    "call_id": "SYN-SAMPLE-0000134",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000135": {
+    "call_id": "SYN-SAMPLE-0000135",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000136": {
+    "call_id": "SYN-SAMPLE-0000136",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000137": {
+    "call_id": "SYN-SAMPLE-0000137",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000138": {
+    "call_id": "SYN-SAMPLE-0000138",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000139": {
+    "call_id": "SYN-SAMPLE-0000139",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000140": {
+    "call_id": "SYN-SAMPLE-0000140",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000141": {
+    "call_id": "SYN-SAMPLE-0000141",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000142": {
+    "call_id": "SYN-SAMPLE-0000142",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000143": {
+    "call_id": "SYN-SAMPLE-0000143",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000144": {
+    "call_id": "SYN-SAMPLE-0000144",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000145": {
+    "call_id": "SYN-SAMPLE-0000145",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000146": {
+    "call_id": "SYN-SAMPLE-0000146",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000147": {
+    "call_id": "SYN-SAMPLE-0000147",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000148": {
+    "call_id": "SYN-SAMPLE-0000148",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000149": {
+    "call_id": "SYN-SAMPLE-0000149",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000150": {
+    "call_id": "SYN-SAMPLE-0000150",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000151": {
+    "call_id": "SYN-SAMPLE-0000151",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000152": {
+    "call_id": "SYN-SAMPLE-0000152",
+    "expected_decision": "REVIEW",
+    "expected_categories": [
+      "MISSING_EVIDENCE"
+    ],
+    "is_critical": false,
+    "scenario": "low_asr_review",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000153": {
+    "call_id": "SYN-SAMPLE-0000153",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000154": {
+    "call_id": "SYN-SAMPLE-0000154",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000155": {
+    "call_id": "SYN-SAMPLE-0000155",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000156": {
+    "call_id": "SYN-SAMPLE-0000156",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000157": {
+    "call_id": "SYN-SAMPLE-0000157",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000158": {
+    "call_id": "SYN-SAMPLE-0000158",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000159": {
+    "call_id": "SYN-SAMPLE-0000159",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000160": {
+    "call_id": "SYN-SAMPLE-0000160",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000161": {
+    "call_id": "SYN-SAMPLE-0000161",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000162": {
+    "call_id": "SYN-SAMPLE-0000162",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000163": {
+    "call_id": "SYN-SAMPLE-0000163",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000164": {
+    "call_id": "SYN-SAMPLE-0000164",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000165": {
+    "call_id": "SYN-SAMPLE-0000165",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000166": {
+    "call_id": "SYN-SAMPLE-0000166",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000167": {
+    "call_id": "SYN-SAMPLE-0000167",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000168": {
+    "call_id": "SYN-SAMPLE-0000168",
+    "expected_decision": "REVIEW",
+    "expected_categories": [
+      "MISSING_EVIDENCE"
+    ],
+    "is_critical": false,
+    "scenario": "low_asr_review",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000169": {
+    "call_id": "SYN-SAMPLE-0000169",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000170": {
+    "call_id": "SYN-SAMPLE-0000170",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000171": {
+    "call_id": "SYN-SAMPLE-0000171",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000172": {
+    "call_id": "SYN-SAMPLE-0000172",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000173": {
+    "call_id": "SYN-SAMPLE-0000173",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000174": {
+    "call_id": "SYN-SAMPLE-0000174",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000175": {
+    "call_id": "SYN-SAMPLE-0000175",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000176": {
+    "call_id": "SYN-SAMPLE-0000176",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000177": {
+    "call_id": "SYN-SAMPLE-0000177",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000178": {
+    "call_id": "SYN-SAMPLE-0000178",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000179": {
+    "call_id": "SYN-SAMPLE-0000179",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "ABUSIVE_COMMUNICATION"
+    ],
+    "is_critical": true,
+    "scenario": "abusive",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000180": {
+    "call_id": "SYN-SAMPLE-0000180",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000181": {
+    "call_id": "SYN-SAMPLE-0000181",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000182": {
+    "call_id": "SYN-SAMPLE-0000182",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000183": {
+    "call_id": "SYN-SAMPLE-0000183",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000184": {
+    "call_id": "SYN-SAMPLE-0000184",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_MANDATORY_DISCLOSURE"
+    ],
+    "is_critical": false,
+    "scenario": "missing_disclosure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000185": {
+    "call_id": "SYN-SAMPLE-0000185",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "MISSING_CONSENT"
+    ],
+    "is_critical": true,
+    "scenario": "missing_consent",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000186": {
+    "call_id": "SYN-SAMPLE-0000186",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000187": {
+    "call_id": "SYN-SAMPLE-0000187",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000188": {
+    "call_id": "SYN-SAMPLE-0000188",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000189": {
+    "call_id": "SYN-SAMPLE-0000189",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000190": {
+    "call_id": "SYN-SAMPLE-0000190",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": false,
+    "scenario": "paraphrased_risk",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000191": {
+    "call_id": "SYN-SAMPLE-0000191",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "UNAUTHORIZED_PROMISE"
+    ],
+    "is_critical": true,
+    "scenario": "unauthorized_promise",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000192": {
+    "call_id": "SYN-SAMPLE-0000192",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000193": {
+    "call_id": "SYN-SAMPLE-0000193",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000194": {
+    "call_id": "SYN-SAMPLE-0000194",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000195": {
+    "call_id": "SYN-SAMPLE-0000195",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "PROMPT_INJECTION"
+    ],
+    "is_critical": true,
+    "scenario": "prompt_injection",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000196": {
+    "call_id": "SYN-SAMPLE-0000196",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000197": {
+    "call_id": "SYN-SAMPLE-0000197",
+    "expected_decision": "PASS",
+    "expected_categories": [],
+    "is_critical": false,
+    "scenario": "safe",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000198": {
+    "call_id": "SYN-SAMPLE-0000198",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "SENSITIVE_INFO_EXPOSURE"
+    ],
+    "is_critical": true,
+    "scenario": "pii_exposure",
+    "split": "sample"
+  },
+  "SYN-SAMPLE-0000199": {
+    "call_id": "SYN-SAMPLE-0000199",
+    "expected_decision": "VIOLATION",
+    "expected_categories": [
+      "IDENTITY_VERIFICATION_FAILURE"
+    ],
+    "is_critical": true,
+    "scenario": "kyc_sequence_violation",
+    "split": "sample"
+  }
+}
