@@ -1,0 +1,20 @@
+=== project-05-portfolioguard (retried clean build) ===
+--- CONTAINER USER: appuser ---
+--- DOCKER RUN (src.main run, exit=0, 9.51s) ---
+docker : {"timestamp": "2026-12-05T15:59:47.855610+00:00", "level": "INFO", "logger": "portfolioguard.main", 
+"message": "PortfolioGuard simulation finished", "data": {"accounts": 50, "days": 504, "elapsed_s": 5.977, 
+"invariant_violations": 0, "rejected_unsuitable": 285}}
+At line:8 char:11
++ $runOut = docker run --rm portfolioguard-ai:local 2>&1
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({"timestamp": "...uitable": 285}}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+--- DOCKER PYTEST (exit=0, 15.01s) ---
+..........                                                               [100%]
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

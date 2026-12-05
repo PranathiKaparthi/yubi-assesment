@@ -1,6 +1,7 @@
 # MarketShield — Final Validation Report & Requirements Traceability
 
-- **Status:** **PASS** (Local Simulation, 11 Tests, Invariants, Live Streamlit UI, 10x Stress, Security Audit, Clean-Env Repro) | **Local Docker Runtime:** **BLOCKED** (Docker Desktop Linux engine pipe inactive on non-elevated Windows host; verified via GitHub Actions CI `ubuntu-latest`) | **Official Tournament:** **NOT APPLICABLE / AWAITING_OFFICIAL_SPEC**
+- **Status:** **PASS** (Local Simulation, 11 Tests, Invariants, Live Streamlit UI, 10x Stress, Security Audit, Clean-Env Repro, Local Docker & GitHub Actions CI) | **Official Tournament:** **NOT APPLICABLE / AWAITING_OFFICIAL_SPEC**
+- **Container Runtime Verification (`validation-evidence/docker/project-03-marketshield_docker.log`):** Local Docker `PASS` (`marketshield:local`, `1119.36 MB`, `appuser`, `src.main run=0` in `19.68s`, `pytest=0` in `23.56s`, API `/health -> 200`); GitHub Actions `ubuntu-latest` CI [`#47530131976`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47530131976) `PASS`.
 - **Tests & Quality Gates (`validation-evidence/tests/project-03-marketshield_junit.xml`):** `11 passed, 0 failed, 0 skipped` (`36.45s` JUnit / `pytest`), `0` Ruff errors, `0` Mypy errors (`22` source files), **`86.23%`** total coverage / **`95.20%`** backend coverage omitting UI (`risk_manager.py` `100.0%`, `strategies.py` `100.0%`, `verifier.py` `100.0%`, `order_book.py` `96.5%`, `adversarial_sim.py` `96.9%`, `api/app.py` `96.6%`), **`0` CVEs** (`pip-audit`).
 - **Strategy Comparison (`2,000` adversarial ticks, `reports/metrics.json`):**
   - `FIXED_SPREAD`: `+$62.99`, Avg |Inv| `58.81`, Max |Inv| `100`, `129` rejected orders, `0` invariant violations.

@@ -51,5 +51,5 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 ## Docker, Assumptions & Limitations
 
 - **Stack:** Python 3.12, Pydantic, NumPy, Pandas, FastAPI, Streamlit, Plotly.
-- **Docker:** `docker build -t marketshield:latest . && docker run --rm marketshield:latest` (non-root `appuser` + `HEALTHCHECK` configured; verified via GitHub Actions CI, local Docker daemon unavailable).
+- **Docker:** `docker build -t marketshield:latest . && docker run --rm marketshield:latest` (`PASS` both locally via Docker Engine `29.9.3` — `appuser`, `run=0` in `19.68s`, `pytest=0` in `23.56s`, API `/health=200` — and in GitHub Actions `ubuntu-latest` CI).
 - **Limitations & Future Work:** All fills reflect synthetic LOB simulation rather than live exchange execution; `OfficialYubiTournamentAdapterStub` awaits the official tournament API specification; for 1M+ tick memory efficiency, archive terminal orders out of `self._orders`.

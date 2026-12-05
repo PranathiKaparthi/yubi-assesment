@@ -8,14 +8,14 @@
 
 ## 1. Executive Summary & Overall Verdict
 
-| Project | Overall Local Engineering Status | Tests (Orig -> Final) | Backend Coverage (Omitting UI) | Total Coverage | Security (`pip-audit` / `bandit` High+Med) | Playwright UI | Clean-Env Repro | Local Docker |
+| Project | Overall Local Engineering Status | Tests (Orig -> Final) | Backend Coverage (Omitting UI) | Total Coverage | Security (`pip-audit` / `bandit` High+Med) | Playwright UI | Clean-Env Repro | Local Docker & CI |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **P1: `project-01-bond-precision`** | **PASS** | `12 -> 16 passed` | `95.51%` | `86.64%` | `0` CVEs / `0` High+Med | **PASS** (`:8511`) | **PASS** (`exit=0`) | **BLOCKED** |
-| **P2: `project-02-valusense`** | **PASS** | `6 -> 10 passed` | `94.07%` | `80.13%` | `0` CVEs / `0` High+Med | **PASS** (`:8512`) | **PASS** (`exit=0`) | **BLOCKED** |
-| **P3: `project-03-marketshield`** | **PASS** | `4 -> 11 passed` | `95.20%` | `86.23%` | `0` CVEs / `0` High+Med | **PASS** (`:8513`) | **PASS** (`exit=0`) | **BLOCKED** |
-| **P4: `project-04-voiceguard`** | **PASS** | `24 -> 27 passed` | `92.04%` | `81.78%` | `0` CVEs / `0` High+Med | **PASS** (`:8514`) | **PASS** (`exit=0`) | **BLOCKED** |
-| **P5: `project-05-portfolioguard`** | **PASS** | `6 -> 10 passed` | `93.95%` | `85.65%` | `0` CVEs / `0` High+Med | **PASS** (`:8515`) | **PASS** (`exit=0`) | **BLOCKED** |
-| **Workspace Totals** | **PASS (All 5 Core + UI + Sec)** | **`52 -> 74 passed`** (`0` failed) | **`92.04%–95.51%`** | **`80.13%–86.64%`** | **`0` CVEs / `0` High+Med** | **5 / 5 PASS** | **5 / 5 PASS** | **Local BLOCKED / CI PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164))** |
+| **P1: `project-01-bond-precision`** | **PASS** | `12 -> 16 passed` | `95.51%` | `86.64%` | `0` CVEs / `0` High+Med | **PASS** (`:8511`) | **PASS** (`exit=0`) | **PASS** |
+| **P2: `project-02-valusense`** | **PASS** | `6 -> 10 passed` | `94.07%` | `80.13%` | `0` CVEs / `0` High+Med | **PASS** (`:8512`) | **PASS** (`exit=0`) | **PASS** |
+| **P3: `project-03-marketshield`** | **PASS** | `4 -> 11 passed` | `95.20%` | `86.23%` | `0` CVEs / `0` High+Med | **PASS** (`:8513`) | **PASS** (`exit=0`) | **PASS** |
+| **P4: `project-04-voiceguard`** | **PASS** | `24 -> 27 passed` | `92.04%` | `81.78%` | `0` CVEs / `0` High+Med | **PASS** (`:8514`) | **PASS** (`exit=0`) | **PASS** |
+| **P5: `project-05-portfolioguard`** | **PASS** | `6 -> 10 passed` | `93.95%` | `85.65%` | `0` CVEs / `0` High+Med | **PASS** (`:8515`) | **PASS** (`exit=0`) | **PASS** |
+| **Workspace Totals** | **PASS (All 5 Core + UI + Docker + Sec)** | **`52 -> 74 passed`** (`0` failed) | **`92.04%–95.51%`** | **`80.13%–86.64%`** | **`0` CVEs / `0` High+Med** | **5 / 5 PASS** | **5 / 5 PASS** | **5 / 5 PASS (Local + CI [#47530131976](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47530131976))** |
 
 ---
 
@@ -26,7 +26,7 @@
 - **Playwright Chromium Binary:** `chromium-1243` via `uvx --from playwright python`.
 - **Host Limitations Observed Honestly:**
   1. **Windows Smart App Control:** Blocks unsigned script wrappers (`mypy.exe`, `coverage.exe`, `%TEMP%` venv launchers); resolved cleanly via `.venv\Scripts\python.exe -m <tool>` and `uv run --no-project --with-requirements requirements.lock`.
-  2. **Docker Desktop Daemon (`BLOCKED` locally):** `com.docker.service` is `Stopped` and pipe `//./pipe/dockerDesktopLinuxEngine` is absent on this non-elevated host. Container build/run is automated via `.github/workflows/ci.yml` on `ubuntu-latest`.
+  2. **Local Docker Desktop Engine (`29.9.3` / `4.99.0`):** Started and verified locally (`docker build`, non-root `appuser`, `src.main run`, `pytest`, and FastAPI `/health` `200`) across all 5 images (`validation-evidence/docker/docker_validation_report.json`), in addition to `ubuntu-latest` GitHub Actions CI.
 
 ---
 
@@ -163,11 +163,16 @@ Measured via `python -m coverage xml` (`validation-evidence/coverage/*_coverage.
 
 ---
 
-## 16. Docker & Containerization Verification
+## 16. Docker & Containerization Verification (`5 / 5 PASS`)
 
 - **All 5 `Dockerfile`s Hardened:** Non-root `appuser`, `EXPOSE 8000 8501`, and `HEALTHCHECK`.
-- **Local Host Status:** **BLOCKED** (`com.docker.service` `Stopped`, Linux engine pipe absent).
-- **GitHub Actions CI (`ubuntu-latest`) — VERIFIED PASS:** Root workflow run [`47524337164`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164) on commit [`3df9a4e`](https://github.com/PranathiKaparthi/yubi-assesment/commit/3df9a4e21788e966ef439224a7e5b1258cddd689) completed with **`success`** across all 5 matrix jobs (`ruff`, `mypy`, `coverage --omit="src/dashboard/app.py" --fail-under=85`, `bandit -r src -ll -ii`, `python -m src.main run`, `docker build`, and `docker run --rm`).
+- **Local Docker Desktop Verification (`validation-evidence/docker/docker_validation_report.json`):** **5 / 5 PASS** (`docker version 29.9.3`, non-root `appuser` confirmed via `id -u -n`, FastAPI `/health` returned HTTP `200`):
+  - `bond-precision:local` (`1301.13 MB`): `build=0`, `src.main run=0` (`5.61s`), `pytest=0` (`10.70s`)
+  - `valusense-ai:local` (`1377.97 MB`): `build=0`, `src.main run=0` (`14.88s`), `pytest=0` (`18.24s`)
+  - `marketshield:local` (`1119.36 MB`): `build=0`, `src.main run=0` (`19.68s`), `pytest=0` (`23.56s`)
+  - `voiceguard-ai:local` (`1378.98 MB`): `build=0`, `src.main run=0` (`12.54s`), `pytest=0` (`20.58s`)
+  - `portfolioguard-ai:local` (`1300.49 MB`): `build=0`, `src.main run=0` (`9.51s`), `pytest=0` (`15.01s`)
+- **GitHub Actions CI (`ubuntu-latest`):** Workflow run [`47530131976`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47530131976) completed with **`success`** across all 5 matrix jobs (`ruff`, `mypy`, `coverage --omit="src/dashboard/app.py" --fail-under=85`, `bandit -r src -ll -ii`, `python -m src.main run`, `docker build`, and `docker run --rm`).
 
 ---
 
@@ -200,8 +205,7 @@ Copied clean project sources (excluding `.venv/`, `*.db`, caches) into `%TEMP%\y
 ## 20. Remaining Known Gaps & Honest Disclosures
 
 1. `VIT X Yubi Assignment (1).pdf` was unavailable locally (`BLOCKED`).
-2. Local Windows Docker daemon did not start (`BLOCKED` locally; delegated to GitHub Actions `ubuntu-latest` CI).
-3. All datasets and compliance policy bundles are synthetic (`SYNTHETIC_*` labeled in every `metrics.json`), and MarketShield's official Yubi tournament protocol remains `NOT APPLICABLE / AWAITING_OFFICIAL_SPEC`.
+2. All datasets and compliance policy bundles are synthetic (`SYNTHETIC_*` labeled in every `metrics.json`), and MarketShield's official Yubi tournament protocol remains `NOT APPLICABLE / AWAITING_OFFICIAL_SPEC`.
 
 ---
 
@@ -212,6 +216,7 @@ Copied clean project sources (excluding `.venv/`, `*.db`, caches) into `%TEMP%\y
 - `validation-evidence/security/` — `SECURITY_AUDIT_REPORT.md`, pre-remediation & clean `pip-audit` JSONs, pre/post `bandit` JSONs.
 - `validation-evidence/benchmarks/` — Captured `main`, `perf`, and `stress` logs across all 5 projects.
 - `validation-evidence/screenshots/` — Live Chromium screenshots `p1`–`p5` plus `ui_validation_report.json`.
+- `validation-evidence/docker/` — Full local Docker build, non-root `appuser`, `src.main run`, `pytest`, and API `/health` logs plus `docker_validation_report.json`.
 - `validation-evidence/clean_env_repro.log` — Isolated `%TEMP%` reproduction log across all 5 projects.
 
 ---
@@ -224,6 +229,5 @@ Each directory (`project-01-bond-precision` through `project-05-portfolioguard`)
 
 ## 23. Final Sign-Off Verdict
 
-- **Technical Codebase, Mathematical Accuracy, Security (`0` CVEs), Live UI (`5/5`), Clean-Env Reproduction (`5/5`), Tests (`74/74`), Benchmarks, and GitHub Actions CI + Ubuntu Docker Builds (`47524337164`):** **PASS**
-- **Local Windows Docker Daemon:** **BLOCKED** (`com.docker.service` stopped locally; container builds & runs verified cleanly on `ubuntu-latest` CI).
+- **Technical Codebase, Mathematical Accuracy, Security (`0` CVEs), Live UI (`5/5`), Clean-Env Reproduction (`5/5`), Tests (`74/74`), Benchmarks, Local Docker (`5/5`), and GitHub Actions CI (`47530131976`):** **PASS**
 - **Verdict:** **READY FOR SUBMISSION** (Recommended standalone submission: `project-04-voiceguard`).

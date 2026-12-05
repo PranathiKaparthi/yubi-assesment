@@ -3,8 +3,8 @@
 ## 1. Executive Summary & Readiness
 
 - **Project:** `project-04-voiceguard` (Problem 4: AI Voice Agent Safety & Invariant Verification)
-- **Overall Core Engineering Status:** **PASS** (Code, Invariants, 27 Tests, Security Audit, Live Streamlit UI, 100k/1M Benchmarks, Clean-Env Repro)
-- **Container Runtime Verification:** Local Docker **BLOCKED** (Docker Desktop pipe inactive on non-elevated Windows host) | GitHub Actions CI (`ubuntu-latest` `docker build` + `docker run`): [**PASS (`47524337164`)**](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)
+- **Overall Core Engineering Status:** **PASS** (Code, Invariants, 27 Tests, Security Audit, Live Streamlit UI, 100k/1M Benchmarks, Clean-Env Repro, Local Docker & GitHub CI)
+- **Container Runtime Verification:** Local Docker **PASS** (`voiceguard-ai:local`, `1378.98 MB`, `appuser`, `src.main run=0` in `12.54s`, `pytest=0` in `20.58s`, API `/health -> 200`) | GitHub Actions CI (`ubuntu-latest`): [**PASS (`47530131976`)**](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47530131976)
 - **Submission Readiness:** **READY FOR SINGLE-PROJECT SUBMISSION**
 
 ## 2. Verification Evidence Summary
@@ -21,7 +21,7 @@
 | 100k Daily Scale | `reports/stress_test_results.json` | `100,000` calls in `33.228s` (`3,009.53/s`), `76.28 MB` RAM, `0` inv violations | PASS |
 | 1M 10x Stress | `reports/stress_test_results.json` | `1,000,000` calls in `246.732s` (`4,052.97/s`), `76.33 MB` RAM, `0` inv violations | PASS |
 | Live Dashboard UI | `validation-evidence/ui_validation_report.json` | Playwright on `:8514`: `5` tabs, `4` charts, `6` KPIs, `0` console/page errors | PASS |
-| Local Docker Run | `docker ps` / service check | Docker Desktop Linux engine pipe inactive (`BLOCKED` locally; tested in GitHub CI) | BLOCKED |
+| Docker Build & Run | `docker build` / `docker run --rm` | Local PASS (`12.54s` run, `20.58s` pytest, `appuser`, `/health=200`) + GitHub CI PASS | PASS |
 
 ## 3. Defects Discovered & Corrected
 
@@ -32,4 +32,3 @@
 ## 4. Known Limitations
 
 - Policies and training/eval datasets are synthetic; real deployment requires domain-calibrated data and an external ASR transcription pipeline.
-- Local Docker runtime execution is blocked by the host Docker daemon; container builds run on GitHub Actions `ubuntu-latest`.

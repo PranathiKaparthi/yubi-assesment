@@ -1,6 +1,7 @@
 # ValuSense AI — Final & Mathematical Validation Report
 
-- **Status:** **PASS** (Local Verification, 10 Tests, Live Streamlit UI, 10x Stress, Security Audit, Clean-Env Repro) | **Local Docker Runtime:** **BLOCKED** (Docker Desktop Linux engine pipe inactive on non-elevated Windows host; verified via GitHub Actions CI `ubuntu-latest`)
+- **Status:** **PASS** (Local Verification, 10 Tests, Live Streamlit UI, 10x Stress, Security Audit, Clean-Env Repro, Local Docker & GitHub Actions CI)
+- **Container Runtime Verification (`validation-evidence/docker/project-02-valusense_docker.log`):** Local Docker `PASS` (`valusense-ai:local`, `1377.97 MB`, `appuser`, `src.main run=0` in `14.88s`, `pytest=0` in `18.24s`, API `/health -> 200`); GitHub Actions `ubuntu-latest` CI [`#47530131976`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47530131976) `PASS`.
 - **Tests & Quality Gates (`validation-evidence/tests/project-02-valusense_junit.xml`):** `10 passed, 0 failed, 0 skipped` (`18.99s` JUnit / `pytest`), `0` Ruff errors, `0` Mypy errors (`18` source files), **`80.13%`** total coverage / **`94.07%`** backend coverage omitting UI (`valuation.py` `96.6%`, `collector.py` `98.2%`, `api/app.py` `97.1%`, `input_validator.py` `96.6%`, `features.py` `93.4%`), **`0` CVEs** (`pip-audit`).
 - **Data Quality (`reports/data_quality_report.json` / `reports/metrics.json`):** `1,600/1,600` valid (`100.0%`), `chronological_leakage_free: true`, `245` missing cells handled by train-only imputer, `584` stale quotes flagged.
 - **Accuracy & Calibration (`reports/metrics.json`):**

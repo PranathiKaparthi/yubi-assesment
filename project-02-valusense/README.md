@@ -55,7 +55,7 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 ## Docker & Technology Stack
 
 - **Stack:** Python 3.12, Pydantic, Scikit-learn (`Ridge` + `HistGradientBoostingRegressor`), NumPy, FastAPI, Streamlit, Plotly.
-- **Docker:** `docker build -t valusense-ai:latest . && docker run --rm valusense-ai:latest` (non-root `appuser` + `HEALTHCHECK` configured in `Dockerfile`; local Docker Desktop daemon was unavailable on this host, executed via GitHub Actions CI).
+- **Docker:** `docker build -t valusense-ai:latest . && docker run --rm valusense-ai:latest` (`PASS` both locally via Docker Engine `29.9.3` — `appuser`, `run=0` in `14.88s`, `pytest=0` in `18.24s`, API `/health=200` — and in GitHub Actions `ubuntu-latest` CI).
 
 ## Assumptions, Limitations & Future Improvements
 

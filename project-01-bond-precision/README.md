@@ -51,5 +51,5 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 ## Docker, Assumptions & Known Limitations
 
 - **Stack:** Python 3.12, `Decimal`, Pydantic, NumPy, SciPy, Pandas, FastAPI, Streamlit, Plotly.
-- **Docker:** `docker build -t bond-precision:latest . && docker run --rm bond-precision:latest` (non-root `appuser` + `HEALTHCHECK` configured in `Dockerfile`; local Docker Desktop engine pipe unavailable on Windows host, executed via GitHub Actions CI).
+- **Docker:** `docker build -t bond-precision:latest . && docker run --rm bond-precision:latest` (`PASS` both locally via Docker Engine `29.9.3` — `appuser`, `run=0` in `5.61s`, `pytest=0` in `10.70s`, API `/health=200` — and in GitHub Actions `ubuntu-latest` CI).
 - **Limitations & Future Work:** Closed-form level-coupon reference check excludes variable-day `ACT/ACT_ICMA` stubs/`ACT/ACT_ISDA` multi-year schedules (validated instead via cash-flow schedule invariants and round-trip checks); future work includes callable/floating-rate bonds and C++/Cython YTM root-finding vectorization.

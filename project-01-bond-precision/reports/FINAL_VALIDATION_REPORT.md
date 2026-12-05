@@ -1,6 +1,7 @@
 # BondPrecision — Final & Mathematical Validation Report
 
-- **Status:** **PASS** (Local Engine, Reference Accuracy, Invariants, 16 Tests, Live Streamlit UI, 100k/1M Benchmarks, Security Audit, Clean-Env Repro) | **Local Docker Runtime:** **BLOCKED** (Docker Desktop Linux engine pipe inactive on non-elevated Windows host; verified via GitHub Actions CI `ubuntu-latest`)
+- **Status:** **PASS** (Local Engine, Reference Accuracy, Invariants, 16 Tests, Live Streamlit UI, 100k/1M Benchmarks, Security Audit, Clean-Env Repro, Local Docker & GitHub Actions CI)
+- **Container Runtime Verification (`validation-evidence/docker/project-01-bond-precision_docker.log`):** Local Docker `PASS` (`bond-precision:local`, `1301.13 MB`, `appuser`, `src.main run=0` in `5.61s`, `pytest=0` in `10.70s`, API `/health -> 200`); GitHub Actions `ubuntu-latest` CI [`#47530131976`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47530131976) `PASS`.
 - **Tests & Quality Gates (`validation-evidence/tests/project-01-bond-precision_junit.xml`):** `16 passed, 0 failed, 0 skipped` (`10.49s` JUnit / `pytest`), `0` Ruff errors, `0` Mypy errors (`24` source files), **`86.64%`** total coverage / **`95.51%`** backend coverage omitting UI (`pricing.py` `96.9%`, `schedule.py` `100.0%`, `yield_curve.py` `96.6%`, `reference_calculator.py` `98.5%`, `api/app.py` `94.9%`, `input_validator.py` `95.2%`), **`0` CVEs** (`pip-audit`).
 - **Reference Cross-Validation (`49` regular/zero bonds vs 50-digit Decimal reference, `reports/metrics.json`):**
   - `mean_absolute_pricing_error`: **`2.553e-09`** | `max_absolute_pricing_error`: **`4.956e-09`**

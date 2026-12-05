@@ -1,0 +1,67 @@
+[
+  {
+    "project": "project-01-bond-precision",
+    "tag": "bond-precision:local",
+    "container_user": "appuser",
+    "image_size_mb": 1301.13,
+    "build_exit": 0,
+    "build_seconds": 573.18,
+    "run_exit": 0,
+    "run_seconds": 5.61,
+    "pytest_exit": 0,
+    "pytest_seconds": 10.7,
+    "status": "PASS"
+  },
+  {
+    "project": "project-02-valusense",
+    "tag": "valusense-ai:local",
+    "container_user": "appuser",
+    "image_size_mb": 1377.97,
+    "build_exit": 0,
+    "build_seconds": 320.84,
+    "run_exit": 0,
+    "run_seconds": 14.88,
+    "pytest_exit": 0,
+    "pytest_seconds": 18.24,
+    "status": "PASS"
+  },
+  {
+    "project": "project-03-marketshield",
+    "tag": "marketshield:local",
+    "container_user": "appuser",
+    "image_size_mb": 1119.36,
+    "build_exit": 0,
+    "build_seconds": 265.88,
+    "run_exit": 0,
+    "run_seconds": 19.68,
+    "pytest_exit": 0,
+    "pytest_seconds": 23.56,
+    "status": "PASS"
+  },
+  {
+    "project": "project-04-voiceguard",
+    "tag": "voiceguard-ai:local",
+    "container_user": "appuser",
+    "image_size_mb": 1378.98,
+    "build_exit": 0,
+    "build_seconds": 3303.91,
+    "run_exit": 0,
+    "run_seconds": 12.54,
+    "pytest_exit": 0,
+    "pytest_seconds": 20.58,
+    "status": "PASS"
+  },
+  {
+    "project": "project-05-portfolioguard",
+    "tag": "portfolioguard-ai:local",
+    "container_user": "appuser",
+    "image_size_mb": 1300.49,
+    "build_exit": 0,
+    "build_seconds": 266.0,
+    "run_exit": 0,
+    "run_seconds": 9.51,
+    "pytest_exit": 0,
+    "pytest_seconds": 15.01,
+    "status": "PASS"
+  }
+]

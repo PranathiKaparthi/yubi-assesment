@@ -49,5 +49,5 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 ## Docker, Limitations & Future Improvements
 
 - **Stack:** Python 3.12, `Decimal`, Pydantic, NumPy, SciPy, Pandas, FastAPI, Streamlit, Plotly.
-- **Docker:** `docker build -t portfolioguard-ai:latest . && docker run --rm portfolioguard-ai:latest` (non-root `appuser` + `HEALTHCHECK` configured; executed via GitHub Actions CI).
+- **Docker:** `docker build -t portfolioguard-ai:latest . && docker run --rm portfolioguard-ai:latest` (`PASS` both locally via Docker Engine `29.9.3` — `appuser`, `run=0` in `9.51s`, `pytest=0` in `15.01s`, API `/health=200` — and in GitHub Actions `ubuntu-latest` CI).
 - **Limitations & Future Work:** Uses simulated synthetic 5-regime asset returns rather than live brokerage OMS/market feeds; future enhancements include tax-lot accounting, multi-currency FX settlement, and Black-Litterman/mean-variance covariance optimization.

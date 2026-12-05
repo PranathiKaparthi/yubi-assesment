@@ -63,7 +63,7 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 docker build -t voiceguard-ai:latest .
 docker run --rm voiceguard-ai:latest
 ```
-*(Dockerfile uses non-root `appuser` and `HEALTHCHECK`. Local Docker Desktop Linux engine pipe was unavailable on the Windows host (`BLOCKED` locally), so container execution is verified in the GitHub Actions CI matrix.)*
+*(Dockerfile uses non-root `appuser` and `HEALTHCHECK`; verified `PASS` both locally via Docker Engine `29.9.3` — `run=0` in `12.54s`, `pytest=0` in `20.58s`, API `/health=200` — and in the GitHub Actions CI matrix.)*
 
 ## Measured Performance & Evaluation Results
 
