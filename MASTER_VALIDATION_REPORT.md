@@ -6,11 +6,11 @@
 
 | Project | Sample Run (<180s) | Pytest | Ruff | Mypy | Coverage (Backend / Total) | Security (`pip-audit` / Bandit High+Med) | Live UI (Playwright) | 10x Stress Result | Local Docker |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **P1: BondPrecision** | PASS (`0.873s` / `3.34s` full) | `16/16` | `0` err | `0` err | `95.51%` / `86.64%` | `0` CVEs / `0` High+Med | PASS (`4` tabs, `4` charts) | `1M` bonds in `232.57s` (`55.29 MB`) | BLOCKED (CI configured) |
-| **P2: ValuSense AI** | PASS (`2.65s` fit+inf / `9.92s` full) | `10/10` | `0` err | `0` err | `94.07%` / `80.13%` | `0` CVEs / `0` High+Med | PASS (`3` tabs, `3` charts) | `3,500` bonds in `18.34s` (`31.26 MB`) | BLOCKED (CI configured) |
-| **P3: MarketShield** | PASS (`10.18s` / `12.50s` full) | `11/11` | `0` err | `0` err | `95.20%` / `86.23%` | `0` CVEs / `0` High+Med | PASS (`4` tabs, `4` charts) | `20k` ticks in `42.54s` (`191.18 MB`) | BLOCKED (CI configured) |
-| **P4: VoiceGuard AI** | PASS (`5.36s` / `11.67s` full) | `27/27` | `0` err | `0` err | `92.04%` / `81.78%` | `0` CVEs / `0` High+Med | PASS (`5` tabs, `4` charts) | `1M` calls in `246.73s` (`76.33 MB`) | BLOCKED (CI configured) |
-| **P5: PortfolioGuard AI** | PASS (`4.88s` / `6.06s` full) | `10/10` | `0` err | `0` err | `93.95%` / `85.65%` | `0` CVEs / `0` High+Med | PASS (`4` tabs, `3` charts) | `500` accts in `7.73s` (`74.22 MB`) | BLOCKED (CI configured) |
+| **P1: BondPrecision** | PASS (`0.873s` / `3.34s` full) | `16/16` | `0` err | `0` err | `95.51%` / `86.64%` | `0` CVEs / `0` High+Med | PASS (`4` tabs, `4` charts) | `1M` bonds in `232.57s` (`55.29 MB`) | Local BLOCKED / CI [PASS](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164/job/145687340594) |
+| **P2: ValuSense AI** | PASS (`2.65s` fit+inf / `9.92s` full) | `10/10` | `0` err | `0` err | `94.07%` / `80.13%` | `0` CVEs / `0` High+Med | PASS (`3` tabs, `3` charts) | `3,500` bonds in `18.34s` (`31.26 MB`) | Local BLOCKED / CI [PASS](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164/job/145687340300) |
+| **P3: MarketShield** | PASS (`10.18s` / `12.50s` full) | `11/11` | `0` err | `0` err | `95.20%` / `86.23%` | `0` CVEs / `0` High+Med | PASS (`4` tabs, `4` charts) | `20k` ticks in `42.54s` (`191.18 MB`) | Local BLOCKED / CI [PASS](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164/job/145687340529) |
+| **P4: VoiceGuard AI** | PASS (`5.36s` / `11.67s` full) | `27/27` | `0` err | `0` err | `92.04%` / `81.78%` | `0` CVEs / `0` High+Med | PASS (`5` tabs, `4` charts) | `1M` calls in `246.73s` (`76.33 MB`) | Local BLOCKED / CI [PASS](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164/job/145687340482) |
+| **P5: PortfolioGuard AI** | PASS (`4.88s` / `6.06s` full) | `10/10` | `0` err | `0` err | `93.95%` / `85.65%` | `0` CVEs / `0` High+Med | PASS (`4` tabs, `3` charts) | `500` accts in `7.73s` (`74.22 MB`) | Local BLOCKED / CI [PASS](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164/job/145687340769) |
 
 ## 2. Independent Principal Engineer Audit Log (Discovered & Fixed Defects)
 

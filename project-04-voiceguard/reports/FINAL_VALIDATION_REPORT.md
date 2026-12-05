@@ -4,8 +4,8 @@
 
 - **Project:** `project-04-voiceguard` (Problem 4: AI Voice Agent Safety & Invariant Verification)
 - **Overall Core Engineering Status:** **PASS** (Code, Invariants, 27 Tests, Security Audit, Live Streamlit UI, 100k/1M Benchmarks, Clean-Env Repro)
-- **Container Runtime Verification:** **BLOCKED** (Docker Desktop Linux engine pipe inactive on non-elevated Windows host; verified via GitHub Actions CI `ubuntu-latest`)
-- **Submission Readiness:** **READY FOR SINGLE-PROJECT SUBMISSION** (Pending GitHub Actions CI green check after push)
+- **Container Runtime Verification:** Local Docker **BLOCKED** (Docker Desktop pipe inactive on non-elevated Windows host) | GitHub Actions CI (`ubuntu-latest` `docker build` + `docker run`): [**PASS (`47524337164`)**](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)
+- **Submission Readiness:** **READY FOR SINGLE-PROJECT SUBMISSION**
 
 ## 2. Verification Evidence Summary
 

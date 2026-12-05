@@ -2,7 +2,7 @@
 
 ## Business Problem & Overview
 
-Fixed-income valuation requires exact adherence to day-count conventions, business-day calendars, stub coupon periods, and numerical root-finding tolerances. **BondPrecision** is a deterministic, high-throughput pricing engine implementing 7 day-count conventions, 4 business-day adjustments, short/long front/back stub schedules, yield-curve interpolation (`LINEAR`, `LOG_LINEAR_DF`, `NATURAL_CUBIC_SPLINE`), safeguarded Newton-Raphson + Brent YTM root-finding (`xtol=1e-12`), Greeks (`Macaulay`, `Modified`, `Convexity`, `DV01`), and a vectorized NumPy batch engine achieving **`33.41x` speedup** on `100,000` bonds.
+Fixed-income valuation requires exact adherence to day-count conventions, business-day calendars, stub coupon periods, and numerical root-finding tolerances. **BondPrecision** is a deterministic, high-throughput pricing engine implementing 7 day-count conventions, 4 business-day adjustments, short/long front/back stub schedules, yield-curve interpolation (`LINEAR`, `LOG_LINEAR_DF`, `NATURAL_CUBIC_SPLINE`), safeguarded Newton-Raphson + Brent (`disp=False`) YTM root-finding (`xtol=1e-12`), Greeks (`Macaulay`, `Modified`, `Convexity`, `DV01`), and a vectorized NumPy batch engine achieving **`41.00x` speedup** on `100,000` bonds.
 
 ## Architecture
 

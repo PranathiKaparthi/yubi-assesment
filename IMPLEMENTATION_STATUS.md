@@ -28,6 +28,7 @@ Last Updated: 2026-12-05
 | Benchmarking & 10x Stress | PASS (`100k` `33.2s`, `1M` `246.7s`) | PASS (`100k` `41.00x`, `1M` `232.6s`) | PASS (`50/200/500` accts `7.73s`) | PASS (`350` & `3.5k` `18.3s`) | PASS (`2k` & `20k` ticks `42.5s`) |
 | Clean-Env Reproduction | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) |
 | Local Docker Runtime | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) |
+| GitHub Actions CI (`ubuntu-latest` + Docker) | PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)) | PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)) | PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)) | PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)) | PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164)) |
 | Documentation & Defense | PASS | PASS | PASS | PASS | PASS |
 | Independent audit | PASS | PASS | PASS | PASS | PASS |
-| Submission readiness | PASS (CI Docker pending push) | PASS (CI Docker pending push) | PASS (CI Docker pending push) | PASS (CI Docker pending push) | PASS (Tournament `NOT APPLICABLE`, CI pending push) |
+| Submission readiness | PASS (READY FOR SUBMISSION) | PASS (READY FOR SUBMISSION) | PASS (READY FOR SUBMISSION) | PASS (READY FOR SUBMISSION) | PASS (Tournament `NOT APPLICABLE`) |

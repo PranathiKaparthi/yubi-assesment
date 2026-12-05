@@ -13,7 +13,7 @@
 
 | Dimension | P4: VoiceGuard AI | P1: BondPrecision | P5: PortfolioGuard AI | P2: ValuSense AI | P3: MarketShield |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Mandatory Req Status** | Core PASS + Live UI PASS (Local Docker `BLOCKED`, CI ready) | Core PASS + Live UI PASS (Local Docker `BLOCKED`, CI ready) | Core PASS + Live UI PASS (Local Docker `BLOCKED`, CI ready) | Core PASS + Live UI PASS (Local Docker `BLOCKED`, CI ready) | Core PASS + Live UI PASS (`NOT APPLICABLE` spec, Local Docker `BLOCKED`) |
+| **Mandatory Req Status** | Core PASS + Live UI PASS + CI Docker PASS (Local Docker `BLOCKED`) | Core PASS + Live UI PASS + CI Docker PASS (Local Docker `BLOCKED`) | Core PASS + Live UI PASS + CI Docker PASS (Local Docker `BLOCKED`) | Core PASS + Live UI PASS + CI Docker PASS (Local Docker `BLOCKED`) | Core PASS + Live UI PASS + CI Docker PASS (`NOT APPLICABLE` spec) |
 | **Automated Tests (`74` total)** | `27/27` passed (7 categories) | `16/16` passed (6 categories) | `10/10` passed (5 categories) | `10/10` passed (4 categories) | `11/11` passed (4 categories) |
 | **Coverage (Backend / Total)** | `92.04%` / `81.78%` | `95.51%` / `86.64%` | `93.95%` / `85.65%` | `94.07%` / `80.13%` | `95.20%` / `86.23%` |
 | **Security (`pip-audit` + `bandit`)** | `0` CVEs, `0` High/Med | `0` CVEs, `0` High/Med | `0` CVEs, `0` High/Med | `0` CVEs, `0` High/Med | `0` CVEs, `0` High/Med |
@@ -46,5 +46,5 @@
 ## Pre-Submission Checklist & Exact Extraction Commands
 
 Before submitting an individual extracted folder externally:
-1. Verify GitHub Actions CI passes `docker build` + `docker run` on `ubuntu-latest` (or run locally with Docker Desktop started).
+1. GitHub Actions CI run [`47524337164`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164) verified `docker build` + `docker run` across all 5 projects on `ubuntu-latest`.
 2. Extract the selected project folder into a clean standalone Git repository (without `.venv/`, `__pycache__/`, `.db` files) and push to its submission remote.

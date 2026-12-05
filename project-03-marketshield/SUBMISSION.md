@@ -36,8 +36,8 @@ Measured over `2,000` adversarial ticks (`458` toxic events, `150` liquidity-wit
 - `FIXED_SPREAD`: Net P&L `+$62.99`, Avg |Inv| `58.81`, Max |Inv| `100` (`129` rejected orders), Max DD `-0.925%`.
 - `ADAPTIVE_SIGNAL`: Net P&L **`+$803.27`**, Avg |Inv| **`8.77`**, Max |Inv| `45` (`0` rejected), Max DD `-0.142%`.
 - `AVELLANEDA_STOIKOV`: Net P&L `+$380.45`, Avg |Inv| `14.36`, Max DD **`-0.063%`**; positive net P&L across all 5 out-of-sample seeds.
-- **10x Stress (`20,000` ticks):** `57.38s` (`348.58 ticks/sec`, `28,064` fills), `191.18 MB` RAM, **`0` invariant violations**.
-- **Tests:** `4/4` passed (`pytest`), `0` Ruff errors, `0` Mypy errors.
+- **10x Stress (`20,000` ticks):** `42.54s` (`470.10 ticks/sec`, `28,064` fills), `191.18 MB` RAM, **`0` invariant violations**.
+- **Tests:** `11/11` passed (`pytest`), `95.20%` backend coverage, `0` Ruff/Mypy errors, `0` CVEs.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 
@@ -45,4 +45,4 @@ Measured over `2,000` adversarial ticks (`458` toxic events, `150` liquidity-wit
 
 ## 8. AI Assistance Audit Log
 
-One genuine AI-generated performance defect was detected and resolved (`docs/AI_ASSISTANCE_AUDIT.md`): `LimitOrderBook.open_orders_for()` scanned `self._orders.values()` on every tick ($O(N^2)$), causing `2,000` ticks to take `105.94s`. Adding an $O(1)$ `_open_by_participant` index cut runtime to `16.81s` (`3.73s` single-strategy `2,000` ticks — **~28x faster**).
+One genuine AI-generated performance defect was detected and resolved (`docs/AI_ASSISTANCE_AUDIT.md`): `LimitOrderBook.open_orders_for()` scanned `self._orders.values()` on every tick ($O(N^2)$), causing `2,000` ticks to take `105.94s`. Adding an $O(1)$ `_open_by_participant` index cut runtime to `10.18s` (`2.96s` single-strategy `2,000` ticks — **~35.8x faster**).

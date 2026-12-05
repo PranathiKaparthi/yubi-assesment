@@ -37,8 +37,8 @@ Verified invariants:
 Measured on synthetic illiquid corporate bond splits (`900` train / `350` cal / `350` test):
 - **All Test (`350` bonds, incl. shocks & unseen issuers):** `Ridge` baseline MAE `2.2486`, R² `0.6369` vs. `Ridge+HGBR` MAE **`2.0113`**, RMSE `4.1371`, R² **`0.7007`**, OOD shock recall **`1.000`**.
 - **Exchangeable In-Distribution Subset (`279` bonds):** MAE **`0.9837`**, R² **`0.7901`**, `95%` empirical coverage **`94.98%`** (cal error `0.0002`, Winkler score `6.1912`), `90%` **`87.46%`**, `80%` **`73.84%`**.
-- **Inference Throughput:** `350` bonds in `1.84s` (`190.69 bonds/s`, `3.36 MB` RAM); `3,500` 10x bonds in `25.59s` (`136.75 bonds/s`, `31.26 MB` RAM).
-- **Tests:** `6/6` passed (`pytest`), `0` Ruff errors, `0` Mypy errors, `0` invariant violations.
+- **Inference Throughput:** `350` bonds (`fit 1.05s`, `infer 2.36s`, `148.07 bonds/s`, `3.36 MB` RAM); `3,500` 10x bonds (`fit 0.57s`, `infer 18.34s`, `190.87 bonds/s`, `31.26 MB` RAM).
+- **Tests:** `10/10` passed (`pytest`), `94.07%` backend coverage, `0` Ruff/Mypy errors, `0` CVEs, `0` invariant violations.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 

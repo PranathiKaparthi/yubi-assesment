@@ -38,10 +38,10 @@ Enforced invariants:
 
 Measured on AMD Ryzen AI 5 330 (8 logical cores, 15.29 GB RAM, Python 3.12.13, synthetic + independent fixtures):
 - **Evaluation (`416` calls):** Strict binary Precision `1.000`, Recall `0.9746`, F1 `0.9871`; Critical-Violation Recall `1.000` (`161/161`); Independent hand-authored fixtures (`16` calls): Precision `1.000`, Recall `1.000`, F1 `1.000`; Invariant Violations `0`; Completeness `100.0%`.
-- **Persisted Batch Speedup (`1,500` calls):** Baseline `75.67s` (`19.82 calls/s`) vs. Optimized Batched `20.57s` (`72.94 calls/s`, **`3.679x` speedup**).
-- **100,000-Call Daily Workload (`6` workers):** `63.931s` (**`1,564.19 calls/s`**), `76.28 MB` peak RAM, `0` invariant violations.
-- **1,000,000-Call 10x Stress (`6` workers):** `479.755s` (**`2,084.4 calls/s`**), `76.29 MB` peak RAM, `0` invariant violations.
-- **Automated Tests:** `24/24` passed (`pytest`), `0` Ruff errors, `0` Mypy errors.
+- **Persisted Batch Speedup (`1,500` calls):** Baseline `67.01s` (`22.38 calls/s`) vs. Optimized Batched `19.63s` (`76.42 calls/s`, **`3.414x` speedup**; `4.706x` on `500` calls).
+- **100,000-Call Daily Workload (`6` workers):** `33.228s` (**`3,009.53 calls/s`**), `76.28 MB` peak RAM, `0` invariant violations.
+- **1,000,000-Call 10x Stress (`6` workers):** `246.732s` (**`4,052.97 calls/s`**), `76.33 MB` peak RAM, `0` invariant violations.
+- **Automated Tests:** `27/27` passed (`pytest`), `92.04%` backend coverage, `0` Ruff/Mypy errors, `0` CVEs.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 

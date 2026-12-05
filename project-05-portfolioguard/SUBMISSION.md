@@ -33,10 +33,10 @@ Verified invariants (`src/invariants/verifier.py`):
 ## 6. Empirical Benchmarks & Performance Metrics
 
 Measured on AMD Ryzen AI 5 330 (8 logical cores, 15.29 GB RAM, Python 3.12.13):
-- **50 Accounts × 504 Trading Days (`25,200` account-days):** `5.88s` (`11.94s` w/ `tracemalloc`), `1,283` executed trades, `285` unsuitable rogue proposals blocked, `81` passive drift events remediated, `7.06 MB` peak RAM, **`0` invariant violations**.
-- **200 Accounts × 504 Days:** `2.51s` (`40,228.64 account-days/sec`), `1,155` unsuitable proposals blocked, `0` invariant violations.
-- **500 Accounts × 504 Days (10x Stress, `252,000` account-days):** **`7.12s` (`35,379.98 account-days/sec`)**, `12,823` trades, `2,895` unsuitable proposals blocked, `74.18 MB` RAM, **`0` invariant violations**.
-- **Tests:** `6/6` passed (`pytest`), `0` Ruff errors, `0` Mypy errors.
+- **50 Accounts × 504 Trading Days (`25,200` account-days):** `4.88s` (`5,160.15 account-days/sec`), `1,283` executed trades, `285` unsuitable rogue proposals blocked, `81` passive drift events remediated, `7.74 MB` peak RAM, **`0` invariant violations**.
+- **200 Accounts × 504 Days:** `2.56s` (`39,342.75 account-days/sec`), `1,155` unsuitable proposals blocked, `0` invariant violations.
+- **500 Accounts × 504 Days (10x Stress, `252,000` account-days):** **`7.73s` (`32,591.10 account-days/sec`)**, `12,823` trades, `2,895` unsuitable proposals blocked, `74.22 MB` RAM, **`0` invariant violations**.
+- **Tests:** `10/10` passed (`pytest`), `93.95%` backend coverage, `0` Ruff/Mypy errors, `0` CVEs.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 
@@ -44,4 +44,4 @@ In-memory isolated `AccountLedger` objects deliver `35k+ account-days/sec` at 50
 
 ## 8. AI Assistance Audit Log
 
-One genuine AI-generated defect was caught and fixed (`docs/AI_ASSISTANCE_AUDIT.md`): target allocations originally sat directly on `min_cash_weight` and `max_single_asset_weight` boundaries with a `1e-4` drift trigger, causing `13,831` passive drift events, `34,928` churn trades, and `204.12s` runtime. Adding `1%` cash and `1.5%` concentration headroom plus a `20 bps` deadband cut runtime to `5.88s` (`34.7x` faster).
+One genuine AI-generated defect was caught and fixed (`docs/AI_ASSISTANCE_AUDIT.md`): target allocations originally sat directly on `min_cash_weight` and `max_single_asset_weight` boundaries with a `1e-4` drift trigger, causing `13,831` passive drift events, `34,928` churn trades, and `204.12s` runtime. Adding `1%` cash and `1.5%` concentration headroom plus a `20 bps` deadband cut runtime to `4.88s` kernel (**~41.8x faster**).

@@ -33,17 +33,17 @@ Verified invariants across all priced bonds (`src/invariants/verifier.py`):
 ## 6. Empirical Benchmarks & Performance Metrics
 
 Measured on AMD Ryzen AI 5 330 (8 logical cores, 15.29 GB RAM, Python 3.12.13):
-- **Sample Evaluation (`204` bonds):** `0.918s`, `0` invariant violations across `1,020` checks.
+- **Sample Evaluation (`204` bonds):** `0.8734s` kernel (`233.57 bonds/s`), `0` invariant violations across `1,020` checks.
 - **50-Digit Reference Cross-Check (`49` regular/zero bonds):** Mean Abs Error **`2.553e-09`**, Max Abs Error **`4.956e-09`**, Max Yield Error **`1e-12`**, Accrued Error **`0.0`**, Cash-Flow Reconciliation Error **`0.0`**.
 - **Batch Speedup (Sequential Scalar vs. Optimized Vectorized):**
-  - `1,000` bonds: `4.22s` -> `0.61s` (**`6.87x`**)
-  - `10,000` bonds: `55.38s` -> `2.38s` (**`23.23x`**)
-  - `100,000` bonds: `99.86s` -> **`2.99s` (`33,451.68 bonds/sec`, `33.41x` speedup)**
-- **Tests:** `12/12` passed (`pytest`), `0` Ruff errors, `0` Mypy errors.
+  - `1,000` bonds: `4.68s` -> `0.26s` (**`18.06x`**)
+  - `10,000` bonds: `46.81s` -> `2.40s` (**`19.54x`**)
+  - `100,000` bonds: `81.45s` -> **`1.99s` (`50,332.88 bonds/sec`, `41.00x` speedup)**
+- **Tests:** `16/16` passed (`pytest`), `95.51%` backend coverage, `0` Ruff/Mypy errors, `0` CVEs.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 
-`price_batch_vectorized_fast()` groups regular/zero-coupon bonds by `(frequency, remaining_periods)` to price in NumPy float64 matrices (`33.41x` faster, `79 MB` vs. `3,124 MB`), trading explicit stub-calendar granularity for portfolio-level speed while scalar `price_bond()` preserves full `Decimal` contractual schedules.
+`price_batch_vectorized_fast()` groups regular/zero-coupon bonds by `(frequency, remaining_periods)` to price in NumPy float64 matrices (`41.00x` faster, `78.41 MB` vs. `3,124.16 MB`), trading explicit stub-calendar granularity for portfolio-level speed while scalar `price_bond()` preserves full `Decimal` contractual schedules.
 
 ## 8. AI Assistance Audit Log
 

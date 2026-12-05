@@ -15,7 +15,7 @@
 | **P3: `project-03-marketshield`** | **PASS** | `4 -> 11 passed` | `95.20%` | `86.23%` | `0` CVEs / `0` High+Med | **PASS** (`:8513`) | **PASS** (`exit=0`) | **BLOCKED** |
 | **P4: `project-04-voiceguard`** | **PASS** | `24 -> 27 passed` | `92.04%` | `81.78%` | `0` CVEs / `0` High+Med | **PASS** (`:8514`) | **PASS** (`exit=0`) | **BLOCKED** |
 | **P5: `project-05-portfolioguard`** | **PASS** | `6 -> 10 passed` | `93.95%` | `85.65%` | `0` CVEs / `0` High+Med | **PASS** (`:8515`) | **PASS** (`exit=0`) | **BLOCKED** |
-| **Workspace Totals** | **PASS (All 5 Core + UI + Sec)** | **`52 -> 74 passed`** (`0` failed) | **`92.04%–95.51%`** | **`80.13%–86.64%`** | **`0` CVEs / `0` High+Med** | **5 / 5 PASS** | **5 / 5 PASS** | **BLOCKED** (CI configured) |
+| **Workspace Totals** | **PASS (All 5 Core + UI + Sec)** | **`52 -> 74 passed`** (`0` failed) | **`92.04%–95.51%`** | **`80.13%–86.64%`** | **`0` CVEs / `0` High+Med** | **5 / 5 PASS** | **5 / 5 PASS** | **Local BLOCKED / CI PASS ([47524337164](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164))** |
 
 ---
 
@@ -167,7 +167,7 @@ Measured via `python -m coverage xml` (`validation-evidence/coverage/*_coverage.
 
 - **All 5 `Dockerfile`s Hardened:** Non-root `appuser`, `EXPOSE 8000 8501`, and `HEALTHCHECK`.
 - **Local Host Status:** **BLOCKED** (`com.docker.service` `Stopped`, Linux engine pipe absent).
-- **GitHub Actions CI (`ubuntu-latest`):** Configured in root [`.github/workflows/ci.yml`](.github/workflows/ci.yml) and all 5 subproject `.github/workflows/ci.yml` workflows to run `ruff`, `mypy`, `coverage`, `bandit`, `python -m src.main run`, `docker build`, and `docker run --rm`.
+- **GitHub Actions CI (`ubuntu-latest`) — VERIFIED PASS:** Root workflow run [`47524337164`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164) on commit [`3df9a4e`](https://github.com/PranathiKaparthi/yubi-assesment/commit/3df9a4e21788e966ef439224a7e5b1258cddd689) completed with **`success`** across all 5 matrix jobs (`ruff`, `mypy`, `coverage --omit="src/dashboard/app.py" --fail-under=85`, `bandit -r src -ll -ii`, `python -m src.main run`, `docker build`, and `docker run --rm`).
 
 ---
 
@@ -182,10 +182,10 @@ Copied clean project sources (excluding `.venv/`, `*.db`, caches) into `%TEMP%\y
 
 ---
 
-## 18. GitHub CI/CD Workflows Configured
+## 18. GitHub CI/CD Workflows Executed (`PASS`)
 
-- Root workflow: [`.github/workflows/ci.yml`](.github/workflows/ci.yml) (5-project matrix across Linux `ubuntu-latest`, Python `3.12.13`, `requirements.lock` verification, `ruff`, `mypy`, `coverage --omit="src/dashboard/app.py" --fail-under=85`, `bandit`, `src.main run`, `docker build` + `docker run --rm`, report artifacts).
-- Per-project standalone workflows: `project-01..05/.github/workflows/ci.yml` so extracting any single project preserves working CI.
+- **Root Matrix Workflow ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)):** Verified **`completed / success`** in run [`47524337164`](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47524337164) (`ubuntu-latest`, Python `3.12.13`) across all 5 projects (`project-01` .. `project-05`), including `docker build` + `docker run --rm`.
+- **Per-Project Standalone Workflows:** `project-01..05/.github/workflows/ci.yml` configured identically so extracting any single project preserves working CI.
 
 ---
 
@@ -224,5 +224,6 @@ Each directory (`project-01-bond-precision` through `project-05-portfolioguard`)
 
 ## 23. Final Sign-Off Verdict
 
-- **Technical Codebase, Mathematical Accuracy, Security (`0` CVEs), Live UI (`5/5`), Clean-Env Reproduction (`5/5`), Tests (`74/74`), and Benchmarks:** **PASS**
-- **Local Docker Daemon:** **BLOCKED** (Linux container build/run configured in GitHub Actions `ubuntu-latest` CI; verified post-push).
+- **Technical Codebase, Mathematical Accuracy, Security (`0` CVEs), Live UI (`5/5`), Clean-Env Reproduction (`5/5`), Tests (`74/74`), Benchmarks, and GitHub Actions CI + Ubuntu Docker Builds (`47524337164`):** **PASS**
+- **Local Windows Docker Daemon:** **BLOCKED** (`com.docker.service` stopped locally; container builds & runs verified cleanly on `ubuntu-latest` CI).
+- **Verdict:** **READY FOR SUBMISSION** (Recommended standalone submission: `project-04-voiceguard`).
