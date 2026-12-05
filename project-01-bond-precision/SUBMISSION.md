@@ -3,7 +3,7 @@
 - **Candidate Name:** Pranathi Kaparthi
 - **Institution & Roll Identifier:** VIT Vellore | B.Tech Computer Science and Engineering | Roll No: 23BCT0260
 - **GitHub Repository Link:** https://github.com/PranathiKaparthi/yubi-assesment
-- **Target Commit Hash:** [Exact Final Frozen Commit SHA — Submit Externally After Freeze]
+- **Submission Branch & CI Verification:** `main` ([Actions #47529516840](https://github.com/PranathiKaparthi/yubi-assesment/actions/runs/47529516840); freeze via `git rev-parse HEAD` upon submission)
 
 ## 1. Problem Definition
 

@@ -9,4 +9,4 @@
 | VS-05 | OOD, unseen issuer, stale quote escalation | `src/engine/features.py` | `ood_z_distance`, `is_unseen_issuer` | `reports/metrics.json` | `ood_shock_recall = 1.0` | PASS |
 | VS-06 | Invariants (ordered/finite/nonneg) | `src/invariants/verifier.py` | `verify_valuation_invariants` | `tests/integration/test_api_and_invariants.py` | `0` violations across 350 predictions | PASS |
 | VS-07 | Interactive Dashboard (Playwright) & FastAPI | `src/api/app.py`, `src/dashboard/app.py` | `app`, Streamlit UI | `validation-evidence/ui_validation_report.json` | API tests pass; Live UI PASS (3 tabs, 3 charts, 0 errors) | PASS |
-| VS-08 | Docker build/run | `Dockerfile` | Container | Local Docker check / GitHub Actions CI | Local Docker BLOCKED (daemon inactive; CI build active) | BLOCKED (Local) |
+| VS-08 | Docker build/run | `Dockerfile` | Container | Local Docker check / GitHub CI `#47529516840` | GitHub CI `ubuntu-latest` Docker PASS; Local Windows Docker BLOCKED (daemon inactive) | PASS (Local `BLOCKED`) |

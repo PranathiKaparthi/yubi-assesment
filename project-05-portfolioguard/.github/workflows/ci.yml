@@ -21,12 +21,12 @@ jobs:
       - name: Lint and typecheck
         run: |
           ruff check src tests data benchmarks
-          mypy src
+          python -m mypy src
       - name: Run tests with coverage
         run: |
-          coverage run --source=src -m pytest --junitxml=reports/test_results.xml
-          coverage json -o reports/coverage.json
-          coverage report --omit="src/dashboard/app.py" --fail-under=85
+          python -m coverage run --source=src -m pytest --junitxml=reports/test_results.xml
+          python -m coverage json -o reports/coverage.json
+          python -m coverage report --omit="src/dashboard/app.py" --fail-under=85
       - name: Smoke evaluation (<180s)
         run: python -m src.main run
       - name: Build and smoke-test Docker image

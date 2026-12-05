@@ -34,3 +34,4 @@ validation-evidence/coverage/*_html/
 .env
 */.env
 data/generated/
+submission-packages/
