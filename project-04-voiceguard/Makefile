@@ -13,7 +13,7 @@ run:
 	$(PYTHON) -m src.main run
 
 test:
-	$(PYTHON) -m coverage run -m pytest --junitxml=reports/test_results.xml
+	$(PYTHON) -m coverage run --source=src -m pytest --junitxml=reports/test_results.xml
 	$(PYTHON) -m coverage json -o reports/coverage.json
 	$(PYTHON) -m coverage report
 

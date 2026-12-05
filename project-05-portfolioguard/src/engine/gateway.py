@@ -241,7 +241,8 @@ class DeterministicTradeAuthorizationGateway:
             raise PermissionError(f"Post-authorization compliance recheck failed: {recheck.violation_codes}")
 
         mkt_px = prices.get(proposal.ticker)
-        assert mkt_px is not None
+        if mkt_px is None or mkt_px <= 0.0:
+            raise PermissionError(f"Missing or invalid market price for {proposal.ticker} prior to commit.")
         exec_px = Decimal(str(mkt_px))
         notional = proposal.quantity * exec_px
         fee = (notional * self.fee_bps / Decimal("10000")).quantize(

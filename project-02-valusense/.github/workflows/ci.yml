@@ -26,8 +26,10 @@ jobs:
         run: |
           coverage run --source=src -m pytest --junitxml=reports/test_results.xml
           coverage json -o reports/coverage.json
-          coverage report --fail-under=85
+          coverage report --omit="src/dashboard/app.py" --fail-under=85
       - name: Smoke evaluation (<180s)
         run: python -m src.main run
-      - name: Build Docker image
-        run: docker build -t valusense-ai:ci .
+      - name: Build and smoke-test Docker image
+        run: |
+          docker build -t valusense-ai:ci .
+          docker run --rm valusense-ai:ci

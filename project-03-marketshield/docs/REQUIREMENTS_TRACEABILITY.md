@@ -8,4 +8,4 @@
 | MS-04 | Adversarial simulation & multi-seed OOS | `src/engine/adversarial_sim.py` | `generate_adversarial_event_stream` | `reports/metrics.json` | 5 OOS seeds positive net P&L, `0` inv violations | PASS |
 | MS-05 | All 10 LOB/accounting/replay invariants | `src/invariants/verifier.py` | `verify_all_strategy_invariants` | `tests/integration/test_sim_and_invariants.py` | `0` violations across 20k+ ticks | PASS |
 | MS-06 | Official Yubi tournament adapter | `src/services/tournament_adapter.py` | `OfficialYubiTournamentAdapterStub` | `tests/integration/test_sim_and_invariants.py` | Marked `AWAITING_OFFICIAL_INTEGRATION` | PARTIAL |
-| MS-07 | Dashboard & Docker | `src/dashboard/app.py`, `Dockerfile` | Streamlit UI | Daemon inactive | NOT VERIFIED |
+| MS-07 | Interactive Dashboard (Playwright) & Docker | `src/dashboard/app.py`, `Dockerfile` | Streamlit UI & Container | `validation-evidence/ui_validation_report.json` | Live UI PASS (4 tabs, 4 charts, 0 errors); Local Docker BLOCKED (daemon inactive; CI build active) | PARTIAL |

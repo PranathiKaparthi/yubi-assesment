@@ -1,0 +1,44 @@
+python.exe : C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\s
+klearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+At C:\Users\kapar\.gemini\antigravity\brain\b3df6961-a326-47cb-82b0-46ac3529cb95\scratch\run_1m_stress.ps1:14 char:1
++ & .\.venv\Scripts\python.exe -m benchmarks.stress_test 2>&1 | Out-Fil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\kapar\...options: iprint:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+100k scale result: {'workload_name': 'streaming_100000', 'mode': 'bounded_streaming_6w', 'calls': 100000, 'median_seconds': 33.228, 'throughput_calls_per_sec': 3009.53, 'peak_memory_mb': 76.28, 'workers': 6, 'pass_count': 51040, 'violation_count': 46433, 'review_count': 2527, 'invariant_violations': 0, 'meets_24h_100k_rate': True, 'meets_8h_100k_rate': True, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}
+1M 10x stress result: {'workload_name': 'streaming_1000000', 'mode': 'bounded_streaming_6w', 'calls': 1000000, 'median_seconds': 246.732, 'throughput_calls_per_sec': 4052.97, 'peak_memory_mb': 76.33, 'workers': 6, 'pass_count': 510705, 'violation_count': 464304, 'review_count': 24991, 'invariant_violations': 0, 'meets_24h_100k_rate': True, 'meets_8h_100k_rate': True, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}

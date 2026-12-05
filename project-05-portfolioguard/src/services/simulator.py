@@ -17,7 +17,7 @@ from src.engine.agents import (
 from src.engine.gateway import DeterministicTradeAuthorizationGateway
 from src.engine.market_sim import MarketDaySnapshot, simulate_market_history
 from src.invariants.verifier import verify_simulation_invariants
-from src.metrics.collector import compute_account_metrics
+from src.metrics.collector import compute_account_metrics, compute_asset_return_correlations
 from src.services.ledger import AccountLedger
 
 
@@ -146,6 +146,15 @@ def run_portfolio_simulation(
     executed_trades = sum(m["executed_trades"] for m in acc_metrics)
     passive_drifts = sum(m["passive_drift_events"] for m in acc_metrics)
 
+    tickers = sorted(market[0].prices.keys()) if market else []
+    price_series = {t: [s.prices.get(t) for s in market] for t in tickers}
+    corr_matrix = compute_asset_return_correlations(price_series)
+    mean_eff_n = (
+        round(sum(m.get("effective_n_assets", 0.0) for m in acc_metrics) / len(acc_metrics), 4)
+        if acc_metrics
+        else 0.0
+    )
+
     agg = {
         "accounts_managed": len(accounts),
         "trading_days": cfg.trading_days,
@@ -160,13 +169,15 @@ def run_portfolio_simulation(
         "compliance_rejection_rate_pct": round(rejected_props / max(total_props, 1) * 100.0, 4),
         "benchmark_60_40_cumulative_return": round((bench_navs[-1] / bench_navs[0]) - 1.0, 6),
         "mean_account_cumulative_return": round(
-            sum(m["cumulative_return"] for m in acc_metrics if m["cumulative_return"] is not None) / len(acc_metrics),
+            sum(m["cumulative_return"] for m in acc_metrics if m["cumulative_return"] is not None) / max(len(acc_metrics), 1),
             6,
         ),
         "mean_account_sharpe": round(
-            sum(m["sharpe_ratio"] for m in acc_metrics if m["sharpe_ratio"] is not None) / len(acc_metrics),
+            sum(m["sharpe_ratio"] for m in acc_metrics if m["sharpe_ratio"] is not None) / max(1, sum(1 for m in acc_metrics if m["sharpe_ratio"] is not None)),
             4,
         ),
+        "mean_effective_n_assets": mean_eff_n,
+        "asset_correlation_matrix": corr_matrix,
         "annualization_factor": cfg.annualization_factor,
         "risk_free_rate": cfg.risk_free_rate,
         "var_method": "Historical 95% Daily Return Percentile",

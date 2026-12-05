@@ -143,7 +143,8 @@ class LimitOrderBook:
 
                 self._exec_seq += 1
                 exec_id = f"EXEC-{self._exec_seq:08d}"
-                assert exec_id not in self._seen_exec_ids
+                if exec_id in self._seen_exec_ids:
+                    raise RuntimeError(f"Duplicate execution_id invariant breach: {exec_id}")
                 self._seen_exec_ids.add(exec_id)
 
                 fill = ExecutionFill(
@@ -204,6 +205,8 @@ class LimitOrderBook:
         new_quantity: int,
         tick: int,
     ) -> tuple[LimitOrder, list[ExecutionFill]]:
+        if not math.isfinite(new_price) or new_price <= 0.0 or new_quantity <= 0:
+            raise ValueError(f"Invalid amended order price={new_price} or quantity={new_quantity}")
         old = self._orders.get(order_id)
         if old is None or old.status in (OrderStatus.FILLED, OrderStatus.CANCELLED, OrderStatus.REJECTED):
             raise ValueError(f"Cannot amend inactive order {order_id}")

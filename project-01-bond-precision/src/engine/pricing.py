@@ -165,7 +165,7 @@ def solve_ytm(
     if f_low * f_high > 0:
         return float(y), False, max_iter
 
-    root, r_info = brentq(f, eff_low, high_bound, xtol=tol, rtol=tol, maxiter=max_iter, full_output=True)
+    root, r_info = brentq(f, eff_low, high_bound, xtol=tol, rtol=tol, maxiter=max_iter, full_output=True, disp=False)
     return float(root), bool(r_info.converged), int(r_info.iterations)
 
 
@@ -397,6 +397,8 @@ def price_batch_vectorized_fast(
         accr_fracs = arr[:, 5]
 
         if m == 0:
+            if np.any(1.0 + ytms <= 0.0):
+                raise ValueError("Zero-coupon yield violates compounding domain 1 + y > 0.")
             dfs = (1.0 + ytms) ** (-t0s)
             dirty = faces * dfs
             accrued = np.zeros_like(dirty)
@@ -405,6 +407,8 @@ def price_batch_vectorized_fast(
             mod_dur = mac_dur / (1.0 + ytms)
             conv = t0s * (t0s + 1.0) / ((1.0 + ytms) ** 2)
         else:
+            if np.any(1.0 + ytms / float(m) <= 0.0):
+                raise ValueError(f"Yield violates compounding domain 1 + y/m > 0 (m={m}).")
             # Matrix shape (batch_size, n_rem)
             k = np.arange(n_rem, dtype=np.float64)[None, :]
             times = t0s[:, None] + k / float(m)

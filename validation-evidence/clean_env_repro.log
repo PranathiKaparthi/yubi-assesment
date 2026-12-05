@@ -1,0 +1,5 @@
+project-01-bond-precision: main_exit=0 pytest_exit=0 summary=-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+project-02-valusense: main_exit=0 pytest_exit=0 summary=-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+project-03-marketshield: main_exit=0 pytest_exit=0 summary=-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+project-04-voiceguard: main_exit=0 pytest_exit=0 summary=-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+project-05-portfolioguard: main_exit=0 pytest_exit=0 summary=-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

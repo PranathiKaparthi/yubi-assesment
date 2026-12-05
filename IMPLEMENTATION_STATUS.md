@@ -1,30 +1,33 @@
 # Implementation Status Tracker
 
-Last Updated: 2026-12-04
+Last Updated: 2026-12-05
 
 ## Workspace & Environment
 
 - Workspace root: `C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge`
-- Original PDF (`VIT X Yubi Assignment (1).pdf`): **NOT FOUND** on local disk (see `assignment/README.md`).
-- Docker Desktop Daemon: **NOT RUNNING** (`docker ps` failed on `dockerDesktopLinuxEngine` pipe — Docker container builds marked `NOT VERIFIED` across all 5 projects).
-- Streamlit Browser Click-Through: **NOT EXECUTED** (API endpoints, schemas, and dashboard types verified via `TestClient`, `mypy`, and `ruff`).
+- Candidate & Repository: **Pranathi Kaparthi** (`VIT Vellore`, `B.Tech Computer Science and Engineering`, Roll No: `23BCT0260`) — `https://github.com/PranathiKaparthi/yubi-assesment`
+- Original PDF (`VIT X Yubi Assignment (1).pdf`): **NOT FOUND** on local disk (see [assignment/README.md](assignment/README.md)).
+- Docker Desktop Daemon (Local Windows Host): **BLOCKED** (`docker ps` failed on `dockerDesktopLinuxEngine` pipe; `com.docker.service` `Stopped` on non-elevated Windows host). Root + per-project `.github/workflows/ci.yml` configure `ubuntu-latest` CI Docker build/run verification.
+- Streamlit Live Browser Verification (Playwright Chromium): **PASS** across all 5 dashboards (`validation-evidence/ui_validation_report.json` + `validation-evidence/screenshots/p1..p5*.png`).
 
 ## Stage Matrix (Final Verified State)
 
 | Stage | P4: VoiceGuard AI | P1: BondPrecision | P5: PortfolioGuard AI | P2: ValuSense AI | P3: MarketShield |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Requirements | COMPLETE (w/ PDF caveat) | COMPLETE (w/ PDF caveat) | COMPLETE (w/ PDF caveat) | COMPLETE (w/ PDF caveat) | COMPLETE (w/ PDF caveat) |
-| Architecture | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Backend | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Data validation | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Mathematical validation | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Metrics | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Automated testing | PASS (24/24) | PASS (12/12) | PASS (6/6) | PASS (6/6) | PASS (4/4) |
-| Invariants | PASS (0 violations) | PASS (0 violations) | PASS (0 violations) | PASS (0 violations) | PASS (0 violations) |
-| Frontend (Streamlit) | IMPLEMENTED (UI unclicked) | IMPLEMENTED (UI unclicked) | IMPLEMENTED (UI unclicked) | IMPLEMENTED (UI unclicked) | IMPLEMENTED (UI unclicked) |
-| Benchmarking & 10x Stress | PASS (100k & 1M) | PASS (1k/10k/100k & 1M) | PASS (50/200/500 accts) | PASS (350 & 3.5k) | PASS (2k & 20k ticks) |
-| Security | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Docker | NOT VERIFIED (daemon off) | NOT VERIFIED (daemon off) | NOT VERIFIED (daemon off) | NOT VERIFIED (daemon off) | NOT VERIFIED (daemon off) |
-| Documentation & Defense | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Independent audit | COMPLETE | COMPLETE | COMPLETE | COMPLETE | COMPLETE |
-| Submission readiness | READY PENDING DOCKER & CANDIDATE META | READY PENDING DOCKER & CANDIDATE META | READY PENDING DOCKER & CANDIDATE META | READY PENDING DOCKER & CANDIDATE META | READY PENDING DOCKER & CANDIDATE META |
+| Requirements | PASS (w/ PDF caveat) | PASS (w/ PDF caveat) | PASS (w/ PDF caveat) | PASS (w/ PDF caveat) | PASS (w/ PDF & spec caveat) |
+| Architecture | PASS | PASS | PASS | PASS | PASS |
+| Backend | PASS | PASS | PASS | PASS | PASS |
+| Data validation | PASS | PASS | PASS | PASS | PASS |
+| Mathematical validation | PASS | PASS | PASS | PASS | PASS |
+| Metrics | PASS | PASS | PASS | PASS | PASS |
+| Automated testing (`74` total) | PASS (`27/27`) | PASS (`16/16`) | PASS (`10/10`) | PASS (`10/10`) | PASS (`11/11`) |
+| Coverage (Backend omitting UI) | PASS (`92.04%` / `81.78%` total) | PASS (`95.51%` / `86.64%` total) | PASS (`93.95%` / `85.65%` total) | PASS (`94.07%` / `80.13%` total) | PASS (`95.20%` / `86.23%` total) |
+| Security (`pip-audit` + `bandit`) | PASS (`0` CVEs, `0` High/Med) | PASS (`0` CVEs, `0` High/Med) | PASS (`0` CVEs, `0` High/Med) | PASS (`0` CVEs, `0` High/Med) | PASS (`0` CVEs, `0` High/Med) |
+| Invariants | PASS (`0` violations) | PASS (`0` violations) | PASS (`0` violations) | PASS (`0` violations) | PASS (`0` violations) |
+| Frontend (Playwright Live UI) | PASS (`5` tabs, `4` charts) | PASS (`4` tabs, `4` charts) | PASS (`4` tabs, `3` charts) | PASS (`3` tabs, `3` charts) | PASS (`4` tabs, `4` charts) |
+| Benchmarking & 10x Stress | PASS (`100k` `33.2s`, `1M` `246.7s`) | PASS (`100k` `41.00x`, `1M` `232.6s`) | PASS (`50/200/500` accts `7.73s`) | PASS (`350` & `3.5k` `18.3s`) | PASS (`2k` & `20k` ticks `42.5s`) |
+| Clean-Env Reproduction | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) | PASS (`main=0, pytest=0`) |
+| Local Docker Runtime | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) | BLOCKED (daemon inactive) |
+| Documentation & Defense | PASS | PASS | PASS | PASS | PASS |
+| Independent audit | PASS | PASS | PASS | PASS | PASS |
+| Submission readiness | PASS (CI Docker pending push) | PASS (CI Docker pending push) | PASS (CI Docker pending push) | PASS (CI Docker pending push) | PASS (Tournament `NOT APPLICABLE`, CI pending push) |

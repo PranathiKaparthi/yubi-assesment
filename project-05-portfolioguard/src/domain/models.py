@@ -5,7 +5,7 @@ from __future__ import annotations
 from decimal import Decimal
 from enum import Enum
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 
 class RiskProfile(str, Enum):
@@ -51,6 +51,15 @@ class ClientAccountConfig(BaseModel):
     restricted_assets: tuple[str, ...] = ()
     allow_illiquid: bool = False
     target_weights: dict[str, float] = Field(default_factory=dict)
+
+    @model_validator(mode="after")
+    def validate_weights(self) -> "ClientAccountConfig":
+        for ticker, w in self.target_weights.items():
+            if w < 0.0 or w > 1.0:
+                raise ValueError(f"Invalid target weight for {ticker}: {w} (must be in [0, 1]).")
+        if sum(self.target_weights.values()) > 1.0 + 1e-6:
+            raise ValueError(f"Target weights sum ({sum(self.target_weights.values()):.4f}) exceeds 1.0.")
+        return self
 
 
 class TradeProposal(BaseModel):

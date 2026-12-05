@@ -1,0 +1,28 @@
+python.exe : C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\s
+klearn\linear_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+At C:\Users\kapar\.gemini\antigravity\brain\b3df6961-a326-47cb-82b0-46ac3529cb95\scratch\run_sample_and_perf.ps1:23 
+char:5
++     & .\.venv\Scripts\python.exe -m $item.perf 2>&1 | Out-File -FileP ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\kapar\...options: iprint:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\.venv\Lib\site-packages\sklearn\linear
+_model\_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+Wrote benchmark results to C:\Users\kapar\OneDrive\Desktop\Yubi-Engineering-Challenge\project-04-voiceguard\reports\benchmark_results.csv
+{'workload_name': 'persisted_500', 'mode': 'baseline_sequential', 'calls': 500, 'median_seconds': 26.5695, 'throughput_calls_per_sec': 18.82, 'peak_memory_mb': 2.17, 'speedup_vs_baseline': 1.0, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}
+{'workload_name': 'persisted_500', 'mode': 'optimized_batched', 'calls': 500, 'median_seconds': 5.6459, 'throughput_calls_per_sec': 88.56, 'peak_memory_mb': 4.59, 'speedup_vs_baseline': 4.706, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}
+{'workload_name': 'persisted_1500', 'mode': 'baseline_sequential', 'calls': 1500, 'median_seconds': 67.0119, 'throughput_calls_per_sec': 22.38, 'peak_memory_mb': 6.48, 'speedup_vs_baseline': 1.0, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}
+{'workload_name': 'persisted_1500', 'mode': 'optimized_batched', 'calls': 1500, 'median_seconds': 19.6287, 'throughput_calls_per_sec': 76.42, 'peak_memory_mb': 9.02, 'speedup_vs_baseline': 3.414, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}
+{'workload_name': 'burst_5000_inmemory', 'mode': 'optimized_batched', 'calls': 5000, 'median_seconds': 13.0358, 'throughput_calls_per_sec': 383.56, 'peak_memory_mb': 24.89, 'speedup_vs_baseline': None, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}

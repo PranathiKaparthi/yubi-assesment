@@ -1,0 +1,9 @@
+python.exe : {"timestamp": "2026-12-04T17:48:25.545381+00:00", "level": "INFO", "logger": "marketshield.main", 
+"message": "MarketShield simulation finished", "data": {"ticks": 2000, "elapsed_s": 10.179, "inv_violations": 0}}
+At C:\Users\kapar\.gemini\antigravity\brain\b3df6961-a326-47cb-82b0-46ac3529cb95\scratch\run_sample_and_perf.ps1:18 
+char:5
++     & .\.venv\Scripts\python.exe -m src.main run 2>&1 | Out-File -Fil ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({"timestamp": "...iolations": 0}}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,141 @@
+[
+  {
+    "project": "project-01-bond-precision",
+    "port": 8511,
+    "status": "PASS",
+    "console_errors": [],
+    "page_errors": [],
+    "tabs_clicked": [
+      "Yield Curve & Scenarios",
+      "Batch Benchmarks & Speedup",
+      "Invariant & Reference Audit",
+      "Bond Pricing Calculator"
+    ],
+    "charts_rendered": 4,
+    "metrics_rendered": 6,
+    "downloads_triggered": false,
+    "screenshot": "validation-evidence/screenshots/p1_bondprecision_dashboard.png",
+    "heading": "BondPrecision \u2014 High-Precision Bond Pricing & Risk Analytics",
+    "metric_texts": [
+      "Clean Price |  | 983.6112 |  | 98.36% Par",
+      "Accrued Interest |  | 16.1602",
+      "Dirty Price |  | 999.7714 |  | 99.98% Par",
+      "YTM |  | 7.0000% |  | Conv: True",
+      "Mod Duration / Mac |  | 3.2204 |  | Mac: 3.3331 yr",
+      "Convexity / DV01 |  | 12.76 |  | DV01: 0.3220"
+    ],
+    "has_exception_box": false,
+    "tables_rendered": 2
+  },
+  {
+    "project": "project-02-valusense",
+    "port": 8512,
+    "status": "PASS",
+    "console_errors": [],
+    "page_errors": [],
+    "tabs_clicked": [
+      "Calibration & Residuals",
+      "Market-Shock & Benchmarks",
+      "Interactive Valuation & Comparables"
+    ],
+    "charts_rendered": 3,
+    "metrics_rendered": 9,
+    "downloads_triggered": false,
+    "screenshot": "validation-evidence/screenshots/p2_valusense_dashboard.png",
+    "heading": "ValuSense AI \u2014 Illiquid Asset Valuation & Uncertainty Calibration",
+    "metric_texts": [
+      "ML MAE (Test) |  | 2.011 |  | Baseline: 2.249",
+      "ML R\u00b2 |  | 0.7007 |  | Baseline: 0.6369",
+      "90% Empirical Cov (In-Dist) |  | 87.5%",
+      "95% Empirical Cov (In-Dist) |  | 95.0%",
+      "Invariant Violations |  | 0",
+      "Fair Value (ML) |  | 92.14 |  | Baseline: 91.86",
+      "80% Prediction Interval |  | [90.40, 93.88]",
+      "90% Prediction Interval |  | [89.84, 94.44]",
+      "95% Prediction Interval |  | [89.05, 95.22]"
+    ],
+    "has_exception_box": false,
+    "tables_rendered": 3
+  },
+  {
+    "project": "project-03-marketshield",
+    "port": 8513,
+    "status": "PASS",
+    "console_errors": [],
+    "page_errors": [],
+    "tabs_clicked": [
+      "Strategy Comparison & OOS",
+      "Trading History & Invariants",
+      "Benchmarks",
+      "Live LOB & Quotes"
+    ],
+    "charts_rendered": 4,
+    "metrics_rendered": 2,
+    "downloads_triggered": false,
+    "screenshot": "validation-evidence/screenshots/p3_marketshield_dashboard.png",
+    "heading": "MarketShield \u2014 Adversarial Market-Making & Risk Engine",
+    "metric_texts": [
+      "Net P&L (After Fees) |  | $268.19",
+      "Gross Spread Capture |  | $310.43"
+    ],
+    "has_exception_box": false,
+    "tables_rendered": 3
+  },
+  {
+    "project": "project-04-voiceguard",
+    "port": 8514,
+    "status": "PASS",
+    "console_errors": [],
+    "page_errors": [],
+    "tabs_clicked": [
+      "Call Evidence Drill-Down",
+      "Throughput & Stress Benchmarks",
+      "Live Audit & Upload",
+      "Policy Governance",
+      "Safety & ML Metrics"
+    ],
+    "charts_rendered": 4,
+    "metrics_rendered": 6,
+    "downloads_triggered": false,
+    "screenshot": "validation-evidence/screenshots/p4_voiceguard_dashboard.png",
+    "heading": "VoiceGuard AI \u2014 Voice Agent Safety & Invariant Verification",
+    "metric_texts": [
+      "Total Audited Calls |  | 416",
+      "Safe (PASS) |  | 51.7% |  | 215 calls",
+      "Violation |  | 46.2% |  | 192 calls",
+      "Human Review |  | 2.2% |  | 9 calls",
+      "Audit Completeness |  | 100.00%",
+      "Invariant Violations |  | 0"
+    ],
+    "has_exception_box": false,
+    "tables_rendered": 5
+  },
+  {
+    "project": "project-05-portfolioguard",
+    "port": 8515,
+    "status": "PASS",
+    "console_errors": [],
+    "page_errors": [],
+    "tabs_clicked": [
+      "Individual Account Drill-Down",
+      "Compliance & Gateway Audit",
+      "10x Stress & Benchmarks",
+      "50-Account Overview"
+    ],
+    "charts_rendered": 3,
+    "metrics_rendered": 6,
+    "downloads_triggered": false,
+    "screenshot": "validation-evidence/screenshots/p5_portfolioguard_dashboard.png",
+    "heading": "PortfolioGuard AI \u2014 Autonomous Portfolio Management & Compliance Gateway",
+    "metric_texts": [
+      "Accounts Managed |  | 50",
+      "Executed Trades |  | 1,283",
+      "Blocked Unsuitable Proposals |  | 285",
+      "Executed Unsuitable Trades |  | 0",
+      "Mean Cum. Return |  | 4.12%",
+      "60/40 Benchmark Return |  | 18.35%"
+    ],
+    "has_exception_box": false,
+    "tables_rendered": 4
+  }
+]

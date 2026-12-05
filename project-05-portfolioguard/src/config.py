@@ -5,7 +5,8 @@ from __future__ import annotations
 import json
 import logging
 import os
-from dataclasses import dataclass
+import secrets
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -23,7 +24,7 @@ class Settings:
     transaction_fee_bps: float = 5.0  # 5 bps per trade notional
     rebalance_interval_days: int = 21  # monthly (~21 trading days) + drift triggers
     drift_threshold: float = 0.03
-    gateway_secret: str = "local-deterministic-gateway-hmac-key"
+    gateway_secret: str = field(default_factory=lambda: secrets.token_hex(32))
     base_dir: Path = Path(__file__).resolve().parent.parent
 
     @classmethod
@@ -33,6 +34,7 @@ class Settings:
             random_seed=int(os.getenv("PORTFOLIOGUARD_RANDOM_SEED", "42")),
             num_accounts=int(os.getenv("PORTFOLIOGUARD_NUM_ACCOUNTS", "50")),
             trading_days=int(os.getenv("PORTFOLIOGUARD_TRADING_DAYS", "504")),
+            gateway_secret=os.getenv("PORTFOLIOGUARD_GATEWAY_SECRET") or secrets.token_hex(32),
         )
 
 

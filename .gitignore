@@ -17,15 +17,20 @@ build/
 */.mypy_cache/
 .ruff_cache/
 */.ruff_cache/
+.hypothesis/
+*/.hypothesis/
 .coverage
 */.coverage
 htmlcov/
+validation-evidence/coverage/*_html/
 
 # Local databases & runtime logs
 *.db
 *.db-wal
 *.db-shm
 *.log
+!validation-evidence/**/*.log
+!validation-evidence/*.log
 .env
 */.env
 data/generated/

@@ -39,5 +39,17 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 | `ADAPTIVE_SIGNAL` | **+\$803.27** | **8.77** | **45** | -0.142% | 2,377 | 0 | **0** |
 | `AVELLANEDA_STOIKOV` | +\$380.45 | 14.36 | 46 | **-0.063%** | 2,645 | 0 | **0** |
 
-- **10x Stress (`20,000` ticks):** `57.38s` (`348.58 ticks/sec`), `28,064` fills, `191.18 MB` RAM, `0` invariant violations.
-- **Tests:** `4/4` passed (`pytest`), `0` Ruff errors, `0` Mypy errors.
+- **Benchmarks (`reports/benchmark_results.csv`):** `2,000` ticks in `2.9616s` (`675.31 ticks/s`, `18.48 MB`); `20,000` ticks (10x stress) in **`42.5444s`** (`470.10 ticks/s`), `28,064` fills, `191.18 MB` RAM, `0` invariant violations.
+- **Tests & Quality:** `11/11` passed (`pytest`), `0` Ruff errors, `0` Mypy errors, **`95%`** backend coverage (`risk_manager.py` `100%`, `strategies.py` `100%`, `order_book.py` `97%`, `adversarial_sim.py` `97%`), `0` Bandit Med/High findings, `0` pip-audit CVEs.
+- **Dashboard UI (Playwright Chromium):** `PASS` (`0` console/page errors, 4/4 tabs clicked, 4 Plotly charts rendered). Screenshot: `../validation-evidence/screenshots/p3_marketshield_dashboard.png`.
+
+## Sample Input & Output
+
+- Input (`data/sample/sample_market_events.json`): `2,000` deterministic `MarketTickEvent` records across `NORMAL`, `TOXIC_INFORMED_BURST`, `LIQUIDITY_WITHDRAWAL_VOL_SPIKE`, `SUSTAINED_DOWNTREND`, and `MARKET_GAP_SHOCK`.
+- Output (`reports/metrics.json`): per-strategy P&L, Sharpe/Sortino, max drawdown, 5-tick adverse selection cost, 5-seed OOS distribution, and `0` invariant violations across all checked runs.
+
+## Docker, Assumptions & Limitations
+
+- **Stack:** Python 3.12, Pydantic, NumPy, Pandas, FastAPI, Streamlit, Plotly.
+- **Docker:** `docker build -t marketshield:latest . && docker run --rm marketshield:latest` (non-root `appuser` + `HEALTHCHECK` configured; verified via GitHub Actions CI, local Docker daemon unavailable).
+- **Limitations & Future Work:** All fills reflect synthetic LOB simulation rather than live exchange execution; `OfficialYubiTournamentAdapterStub` awaits the official tournament API specification; for 1M+ tick memory efficiency, archive terminal orders out of `self._orders`.

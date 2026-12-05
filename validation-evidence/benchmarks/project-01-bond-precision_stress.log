@@ -1,0 +1,1 @@
+Stress test result: {'workload_name': 'stress_1000000_bonds', 'bonds_priced': 1000000, 'elapsed_seconds': 232.5746, 'throughput_bonds_per_sec': 4299.7, 'peak_memory_mb': 55.29, 'os': 'Windows-11-10.0.26300-SP0', 'python_version': '3.12.13', 'cpu_cores_logical': 8, 'ram_total_gb': 15.29}

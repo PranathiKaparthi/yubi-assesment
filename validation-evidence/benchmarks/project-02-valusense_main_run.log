@@ -1,0 +1,10 @@
+python.exe : {"timestamp": "2026-12-04T17:47:44.906272+00:00", "level": "INFO", "logger": "valusense.main", "message": 
+"ValuSense evaluation finished", "data": {"test_count": 350, "ml_mae": 2.0113, "base_mae": 2.2486, "inv_violations": 
+0}}
+At C:\Users\kapar\.gemini\antigravity\brain\b3df6961-a326-47cb-82b0-46ac3529cb95\scratch\run_sample_and_perf.ps1:18 
+char:5
++     & .\.venv\Scripts\python.exe -m src.main run 2>&1 | Out-File -Fil ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({"timestamp": "...iolations": 0}}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

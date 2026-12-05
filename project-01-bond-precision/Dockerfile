@@ -14,6 +14,15 @@ COPY data ./data
 COPY benchmarks ./benchmarks
 COPY tests ./tests
 
-RUN mkdir -p reports
+RUN useradd --create-home --shell /bin/bash appuser \
+    && mkdir -p /app/reports \
+    && chown -R appuser:appuser /app
+
+USER appuser
+
+EXPOSE 8000 8501
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD python -c "import importlib; importlib.import_module('src.main')" || exit 1
 
 CMD ["python", "-m", "src.main", "run"]

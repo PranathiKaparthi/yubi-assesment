@@ -1,7 +1,7 @@
 workload_name,mode,bonds,seconds,throughput_bonds_per_sec,peak_memory_mb,speedup_vs_baseline,os,python_version,cpu_cores_logical,ram_total_gb
-bonds_1000,sequential_scalar,1000,4.2173,237.12,29.7,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
-bonds_1000,optimized_vectorized,1000,0.6137,1629.37,0.66,6.87,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
-bonds_10000,sequential_scalar,10000,55.3785,180.58,296.71,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
-bonds_10000,optimized_vectorized,10000,2.3839,4194.81,6.56,23.23,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
-bonds_100000,sequential_scalar,100000,99.8649,1001.35,3123.83,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
-bonds_100000,optimized_vectorized,100000,2.9894,33451.68,79.15,33.41,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+bonds_1000,sequential_scalar,1000,4.681,213.63,29.7,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+bonds_1000,optimized_vectorized,1000,0.2592,3858.03,0.66,18.06,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+bonds_10000,sequential_scalar,10000,46.8059,213.65,296.71,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+bonds_10000,optimized_vectorized,10000,2.3954,4174.74,6.56,19.54,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+bonds_100000,sequential_scalar,100000,81.4517,1227.72,3124.16,1.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29
+bonds_100000,optimized_vectorized,100000,1.9868,50332.88,78.41,41.0,Windows-11-10.0.26300-SP0,3.12.13,8,15.29

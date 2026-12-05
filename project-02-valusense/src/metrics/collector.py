@@ -45,6 +45,12 @@ def compute_valuation_metrics(
     rmse = float(np.sqrt(np.mean(errs**2)))
     med_ae = float(np.median(abs_errs))
     rel_err = float(np.mean(abs_errs / np.maximum(np.abs(y_true), 1e-9)))
+    nonzero_mask = np.abs(y_true) > 1e-9
+    mape_pct = (
+        round(float(np.mean(abs_errs[nonzero_mask] / np.abs(y_true[nonzero_mask])) * 100.0), 4)
+        if np.any(nonzero_mask)
+        else None
+    )
 
     tss = float(np.sum((y_true - np.mean(y_true)) ** 2))
     rss = float(np.sum(errs**2))
@@ -55,6 +61,7 @@ def compute_valuation_metrics(
             "evaluated_count": len(eval_pairs),
             "mae": round(mae, 4),
             "rmse": round(rmse, 4),
+            "mape_pct": mape_pct,
             "median_ae": round(med_ae, 4),
             "mean_relative_error": round(rel_err, 6),
             "r2": r2,
@@ -97,6 +104,7 @@ def compute_valuation_metrics(
         "evaluated_count": len(eval_pairs),
         "mae": round(mae, 4),
         "rmse": round(rmse, 4),
+        "mape_pct": mape_pct,
         "median_ae": round(med_ae, 4),
         "mean_relative_error": round(rel_err, 6),
         "r2": r2,

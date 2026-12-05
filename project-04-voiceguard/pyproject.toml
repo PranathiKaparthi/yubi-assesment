@@ -5,26 +5,28 @@ description = "AI Voice Agent Safety & Invariant Verification Engine (VIT x Yubi
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "pydantic>=2.10.0,<2.11.0",
-    "fastapi>=0.115.6,<0.116.0",
-    "uvicorn>=0.34.0,<0.35.0",
-    "numpy>=2.2.0,<2.3.0",
-    "pandas>=2.2.3,<2.3.0",
-    "scikit-learn>=1.6.1,<1.7.0",
-    "plotly>=5.24.1,<6.1.0",
-    "streamlit>=1.41.1,<1.44.0",
-    "psutil>=6.1.1,<7.1.0",
-    "python-multipart>=0.0.20,<0.0.21",
-    "httpx>=0.28.1,<0.29.0",
+    "pydantic>=2.10.0,<3.0.0",
+    "fastapi>=0.135.0,<0.136.0",
+    "starlette>=1.0.1,<2.0.0",
+    "uvicorn>=0.34.0,<1.0.0",
+    "numpy>=2.2.0,<2.4.0",
+    "pandas>=2.2.3,<3.0.0",
+    "scikit-learn>=1.6.1,<2.0.0",
+    "plotly>=5.24.1,<7.0.0",
+    "streamlit>=1.54.0,<2.0.0",
+    "pillow>=13.0.0,<14.0.0",
+    "psutil>=6.1.1,<8.0.0",
+    "python-multipart>=0.0.27,<1.0.0",
+    "httpx>=0.28.1,<1.0.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.3.4,<8.4.0",
-    "hypothesis>=6.124.0,<6.130.0",
-    "coverage>=7.6.10,<7.8.0",
-    "ruff>=0.9.0,<0.10.0",
-    "mypy>=1.14.1,<1.16.0",
+    "pytest>=9.0.3,<10.0.0",
+    "hypothesis>=6.124.0,<7.0.0",
+    "coverage>=7.6.10,<8.0.0",
+    "ruff>=0.9.0,<1.0.0",
+    "mypy>=1.14.1,<2.0.0",
 ]
 
 [build-system]

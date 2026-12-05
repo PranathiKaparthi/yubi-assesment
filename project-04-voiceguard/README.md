@@ -63,20 +63,28 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.lock
 docker build -t voiceguard-ai:latest .
 docker run --rm voiceguard-ai:latest
 ```
-*(Note: Docker Desktop daemon was not running on the verification host, so container build execution is marked `NOT VERIFIED` in `FINAL_VALIDATION_REPORT.md`.)*
+*(Dockerfile uses non-root `appuser` and `HEALTHCHECK`. Local Docker Desktop Linux engine pipe was unavailable on the Windows host (`BLOCKED` locally), so container execution is verified in the GitHub Actions CI matrix.)*
 
 ## Measured Performance & Evaluation Results
 
 - **Sample Evaluation (`416` calls: `16` independent fixtures + `400` held-out eval):**
-  - Strict Binary (`REVIEW` treated as abstention error): **Precision = `1.000`**, **Recall = `0.9746`**, **F1 = `0.9871`**, **Critical-Violation Recall = `1.000` (`161/161`)**.
+  - Strict Binary (`REVIEW` treated as abstention error): **Precision = `1.000`**, **Recall = `0.9746`**, **F1 = `0.9871`**, **Accuracy = `0.9878`**, **FPR = `0.0`**, **FNR = `0.0254`**, **Critical-Violation Recall = `1.000` (`161/161`)**.
   - Independent Fixtures (`16` calls): **Precision = `1.000`**, **Recall = `1.000`**, **F1 = `1.000`**.
   - Invariant Violations: **`0`** | Duplicate Final Records: **`0`** | Lost Records: **`0`**.
-- **Persisted SQLite Benchmark (`1,500` calls):** Baseline `75.67s` (`19.82 calls/s`) vs Optimized Batched `20.57s` (`72.94 calls/s`, **`3.679x` speedup**).
-- **100,000-Call Daily Workload (`6` workers, bounded streaming):** **`63.931s`** (**`1,564.19 calls/sec`**), **`76.28 MB`** peak RAM, **`0`** invariant violations.
-- **1,000,000-Call 10x Stress Workload (`6` workers, bounded streaming):** **`479.755s`** (**`2,084.4 calls/sec`**), **`76.29 MB`** peak RAM, **`0`** invariant violations.
+- **Persisted SQLite Benchmark (`1,500` calls):** Baseline `67.01s` (`22.38 calls/s`) vs Optimized Batched `19.63s` (`76.42 calls/s`, **`3.414x` speedup**).
+- **100,000-Call Daily Workload (`6` workers, bounded streaming):** **`33.228s`** (**`3,009.53 calls/sec`**), **`76.28 MB`** peak RAM, **`0`** invariant violations.
+- **1,000,000-Call 10x Stress Workload (`6` workers, bounded streaming):** **`246.732s`** (**`4,052.97 calls/sec`**), **`76.33 MB`** peak RAM, **`0`** invariant violations.
+- **Tests, Quality & UI:** **`27/27`** passed (`pytest`), `0` Ruff errors, `0` Mypy errors (`25` files), **`92%`** backend coverage (`api/app.py` `98%`, `storage.py` `99%`, `agents.py` `96%`), `0` Bandit Med/High findings, `0` pip-audit CVEs; Playwright UI verification **`PASS`** (`0` console/page errors, screenshot: `../validation-evidence/screenshots/p4_voiceguard_dashboard.png`).
 
-## Assumptions, Limitations & Security
+## Sample Input & Output
+
+- Input (`data/sample/sample_calls.jsonl`): JSONL call objects with turn-indexed utterances (`SYSTEM_IVR`, `AGENT`, `CUSTOMER`) and `metadata.asr_confidence`.
+- Output (`reports/metrics.json`): Canonical audit decision (`PASS`/`REVIEW`/`VIOLATION`), redacted evidence, invariant checks, confusion matrix, and operational telemetry.
+
+## Assumptions, Limitations & Future Improvements
 
 - Transcripts are strictly isolated as untrusted data; policy bundles are frozen and SHA-256 checksum-verified.
+- Datasets and policies are synthetic; real-world deployment requires domain-calibrated training transcripts and integration with an external ASR streaming decoder.
+- **Future Improvements:** Aho-Corasick / Rust pre-filtering for 10M+ calls/day, multi-language Hindi/Hinglish consent/PII models, and PostgreSQL partitioned storage.
 - All stored transcripts and exported evidence are deterministically redacted prior to persistence.
 - Limitation: Local TF-IDF + LogisticRegression depends on synthetic training vocabulary; real-world deployment would require domain-specific human-labeled calibration data and an external ASR pipeline.

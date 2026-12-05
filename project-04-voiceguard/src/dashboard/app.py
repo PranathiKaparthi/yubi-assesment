@@ -1,4 +1,4 @@
-"""VoiceGuard AI Enterprise Compliance & Safety Dashboard."""
+"""VoiceGuard AI Voice-Agent Compliance & Safety Verification Dashboard."""
 
 from __future__ import annotations
 

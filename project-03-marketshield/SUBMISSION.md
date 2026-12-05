@@ -1,7 +1,7 @@
 # Submission Header: Problem 3 — Adversarial Market-Making Agent (MarketShield)
 
-- **Candidate Name:** K PRANATHI
-- **Institution & Roll Identifier:** VIT | 23BCT0260
+- **Candidate Name:** Pranathi Kaparthi
+- **Institution & Roll Identifier:** VIT Vellore | B.Tech Computer Science and Engineering | Roll No: 23BCT0260
 - **GitHub Repository Link:** https://github.com/PranathiKaparthi/yubi-assesment
 - **Target Commit Hash:** [Exact Final Frozen Commit SHA — Submit Externally After Freeze]
 

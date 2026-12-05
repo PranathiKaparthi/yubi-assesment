@@ -95,7 +95,8 @@ class ValuSenseEngine:
 
     def _explain_batch(self, x_imp: np.ndarray, x_scaled: np.ndarray, base_preds: np.ndarray) -> list[dict[str, float]]:
         """Vectorized batch local sensitivity attribution relative to training medians."""
-        assert self._train_feature_medians is not None
+        if self._train_feature_medians is None:
+            raise RuntimeError("Feature medians unavailable before training.")
         n_rows, n_feats = x_imp.shape
         # Build (n_rows * n_feats, n_feats) perturbed matrix in one NumPy allocation
         perturbed_imp = np.repeat(x_imp, n_feats, axis=0)

@@ -13,6 +13,7 @@ from src.engine.order_book import LimitOrderBook
 from src.engine.risk_manager import RiskManager
 from src.engine.strategies import MarketMakerStrategy
 from src.metrics.collector import compute_strategy_metrics
+from src.validators.input_validator import validate_event_stream, validate_risk_config
 
 
 @dataclass(frozen=True)
@@ -124,6 +125,10 @@ def run_market_making_simulation(
         max_loss_limit=cfg.max_loss_limit,
         stale_tick_threshold=cfg.stale_tick_threshold,
     )
+    validate_risk_config(rcfg)
+    validate_event_stream(events)
+    if not events:
+        raise ValueError("Market event stream cannot be empty.")
     book = LimitOrderBook(maker_fee_bps=cfg.maker_fee_bps, taker_fee_bps=cfg.taker_fee_bps)
     risk = RiskManager(rcfg, starting_equity=cfg.initial_cash)
     strat = MarketMakerStrategy(

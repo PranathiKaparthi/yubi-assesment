@@ -1,5 +1,5 @@
 {
-  "run_id": "marketshield-sample-1796401603",
+  "run_id": "marketshield-sample-1796406505",
   "data_source_label": "SYNTHETIC_ADVERSARIAL_LOB_SIMULATION",
   "tournament_integration_status": "AWAITING_OFFICIAL_SPEC",
   "engine_version": "1.0.0",
@@ -164,11 +164,11 @@
     }
   ],
   "operational_metrics": {
-    "elapsed_seconds": 45.7048,
+    "elapsed_seconds": 10.1789,
     "events_processed": 6000,
-    "throughput_events_per_sec": 131.28,
-    "peak_memory_mb": 29.54,
-    "cpu_utilization_pct": 82.5
+    "throughput_events_per_sec": 589.46,
+    "peak_memory_mb": 29.47,
+    "cpu_utilization_pct": 92.8
   },
   "sample_timeline_as": [
     {

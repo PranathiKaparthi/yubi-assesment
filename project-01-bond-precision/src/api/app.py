@@ -41,6 +41,16 @@ def price_single(payload: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _csv_safe(val: Any) -> str:
+    s = str(val)
+    if s and s[0] in ("=", "+", "-", "@", "\t", "\r"):
+        try:
+            float(s)
+        except ValueError:
+            return "'" + s
+    return s
+
+
 @app.post("/price/batch")
 async def price_batch_upload(
     file: UploadFile = File(...),
@@ -51,7 +61,10 @@ async def price_batch_upload(
         raise HTTPException(status_code=413, detail="Upload exceeds size limit.")
     txt = raw_bytes.decode("utf-8", errors="replace")
     fname = (file.filename or "").lower()
-    raw_records = parse_bonds_csv(txt) if fname.endswith(".csv") else parse_bonds_json(txt)
+    try:
+        raw_records = parse_bonds_csv(txt) if fname.endswith(".csv") else parse_bonds_json(txt)
+    except (ValueError, json.JSONDecodeError) as exc:
+        raise HTTPException(status_code=422, detail=f"Malformed batch payload: {exc}") from exc
     valid_bonds, dq = inspect_bond_dataset(raw_records)
     results = [price_bond(b, settings=settings) for b in valid_bonds]
 
@@ -63,7 +76,7 @@ async def price_batch_upload(
         for r in results:
             writer.writerow(
                 {
-                    "instrument_id": r.instrument_id,
+                    "instrument_id": _csv_safe(r.instrument_id),
                     "clean_price": str(r.clean_price),
                     "accrued_interest": str(r.accrued_interest),
                     "dirty_price": str(r.dirty_price),

@@ -334,7 +334,9 @@ def inspect_dataset_quality(raw_calls: list[Any]) -> DataQualityReport:
             )
             continue
 
-        assert outcome.record is not None
+        if outcome.record is None:
+            report.invalid_records += 1
+            continue
         if outcome.record.call_id in seen_ids:
             report.duplicate_call_ids += 1
             report.issues.append(

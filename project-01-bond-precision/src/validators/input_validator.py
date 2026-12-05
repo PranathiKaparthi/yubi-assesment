@@ -11,7 +11,7 @@ from typing import Any
 
 from pydantic import ValidationError
 
-from src.domain.models import BondTermSheet, CouponFrequency
+from src.domain.models import BondTermSheet
 
 
 @dataclass
@@ -151,5 +151,4 @@ def inspect_bond_dataset(raw_records: list[Any]) -> tuple[list[BondTermSheet], B
         seen_ids.add(out.bond.instrument_id)
         valid_bonds.append(out.bond)
         report.valid_records += 1
-    _ = CouponFrequency.ANNUAL
     return valid_bonds, report

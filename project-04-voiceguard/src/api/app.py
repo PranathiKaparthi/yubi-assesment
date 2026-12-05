@@ -139,6 +139,16 @@ def get_metrics() -> JSONResponse:
     return JSONResponse(content=json.loads(metrics_path.read_text(encoding="utf-8")))
 
 
+def _csv_safe(val: Any) -> str:
+    s = "" if val is None else str(val)
+    if s and s[0] in ("=", "+", "-", "@", "\t", "\r"):
+        try:
+            float(s)
+        except ValueError:
+            return "'" + s
+    return s
+
+
 @app.get("/report/export")
 def export_report(fmt: str = Query(default="json", pattern="^(json|csv)$")) -> Any:
     rows = storage.list_records(limit=5000, offset=0)
@@ -170,7 +180,7 @@ def export_report(fmt: str = Query(default="json", pattern="^(json|csv)$")) -> A
     writer = csv.DictWriter(buf, fieldnames=fieldnames)
     writer.writeheader()
     for row in rows:
-        writer.writerow({k: row.get(k) for k in fieldnames})
+        writer.writerow({k: _csv_safe(row.get(k)) for k in fieldnames})
     return PlainTextResponse(
         content=buf.getvalue(),
         media_type="text/csv",

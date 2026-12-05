@@ -24,6 +24,6 @@ ValuSense AI prices illiquid bonds using a leakage-free `Ridge + HistGradientBoo
 - **Insufficient Calibration Guard:** `fit_and_calibrate` raises `ValueError` if `len(cal_obs) < min_calibration_samples` (20).
 - **Zero-TSS Guard in R²:** Returns `None` when `TSS <= 1e-12`.
 - **Feature Explanations (`_explain_batch`):** Single batched `(N*13, 13)` perturbation matrix evaluating change vs training feature medians.
-- **10x Bottleneck:** Tree traversal across `N*13` perturbed rows (`25.0s` for 3,500 bonds); in production, replace perturbation attribution with TreeSHAP and vectorize comparable indexing via FAISS/KDTree.
+- **10x Bottleneck:** Tree traversal across `N*13` perturbed rows (`18.34s` for 3,500 bonds); in production, replace perturbation attribution with TreeSHAP and vectorize comparable indexing via FAISS/KDTree.
 - **Concurrency & Stateless Inference:** FastAPI `/value` performs read-only inference on fitted immutable sklearn/NumPy arrays; schema validation blocks NaN/Inf and inverted dates.
 - **Live Modification (Add Sector One-Hot / Macro Spreads):** Append features to `FEATURE_NAMES` and `extract_raw_feature_row()`, re-run `fit_and_calibrate()` on chronological splits, and re-verify `INV-ORDERED-INTERVALS` + coverage.

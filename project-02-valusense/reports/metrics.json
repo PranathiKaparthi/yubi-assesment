@@ -1,5 +1,5 @@
 {
-  "run_id": "valusense-sample-1796401508",
+  "run_id": "valusense-sample-1796406464",
   "data_source_label": "SYNTHETIC_ILLIQUID_BONDS",
   "model_version": "valusense-hgbr-conformal-v1",
   "data_version": "synthetic-illiquid-v1",
@@ -22,6 +22,7 @@
     "evaluated_count": 350,
     "mae": 2.2486,
     "rmse": 4.5568,
+    "mape_pct": 2.7225,
     "median_ae": 1.0015,
     "mean_relative_error": 0.027225,
     "r2": 0.636891
@@ -30,6 +31,7 @@
     "evaluated_count": 350,
     "mae": 2.0113,
     "rmse": 4.1371,
+    "mape_pct": 2.4404,
     "median_ae": 0.8842,
     "mean_relative_error": 0.024404,
     "r2": 0.700697,
@@ -67,6 +69,7 @@
     "evaluated_count": 279,
     "mae": 0.9837,
     "rmse": 1.2264,
+    "mape_pct": 0.9958,
     "median_ae": 0.8247,
     "mean_relative_error": 0.009958,
     "r2": 0.790058,
@@ -101,12 +104,12 @@
     "ood_false_flags_in_normal": 0
   },
   "operational_metrics": {
-    "fit_seconds": 0.9745,
-    "inference_seconds": 4.6847,
-    "throughput_bonds_per_sec": 74.71,
-    "avg_latency_ms": 13.385,
-    "peak_memory_mb": 3.36,
-    "cpu_utilization_pct": 97.0
+    "fit_seconds": 0.8166,
+    "inference_seconds": 1.8359,
+    "throughput_bonds_per_sec": 190.64,
+    "avg_latency_ms": 5.2455,
+    "peak_memory_mb": 3.33,
+    "cpu_utilization_pct": 111.0
   },
   "sample_predictions": [
     {

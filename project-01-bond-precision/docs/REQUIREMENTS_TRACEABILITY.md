@@ -8,5 +8,5 @@
 | BP-04 | Clean/Dirty/Accrued/YTM/Greeks/Yield curves | `src/engine/pricing.py`, `src/engine/yield_curve.py` | `price_bond`, `solve_ytm`, `YieldCurve` | `reports/metrics.json` | Max err `4.96e-9`, YTM err `1e-12` | PASS |
 | BP-05 | Demand elasticity distinct from duration | `src/engine/pricing.py`, `src/services/scenarios.py` | `compute_demand_elasticity` | `tests/unit/test_pricing_and_reference.py` | Verified inverse price-quantity curve | PASS |
 | BP-06 | Independent 50-digit Decimal reference | `src/engine/reference_calculator.py` | `reference_regular_bond_price` | `reports/metrics.json` | 49 bonds cross-checked (`<5e-9`) | PASS |
-| BP-07 | 1k / 10k / 100k sequential vs vectorized | `benchmarks/performance.py` | `benchmark_workload` | `reports/benchmark_results.csv` | `6.87x`, `23.23x`, `33.41x` speedups | PASS |
-| BP-08 | Dashboard & Docker | `src/dashboard/app.py`, `Dockerfile` | Streamlit UI | API tests pass; Docker daemon inactive | NOT VERIFIED |
+| BP-07 | 1k / 10k / 100k sequential vs vectorized | `benchmarks/performance.py` | `benchmark_workload` | `reports/benchmark_results.csv` | `18.06x`, `19.54x`, `41.00x` speedups (`50,333/s` at 100k) | PASS |
+| BP-08 | Interactive Dashboard (Playwright) & Docker | `src/dashboard/app.py`, `Dockerfile` | Streamlit UI & Container | `validation-evidence/ui_validation_report.json` | Live UI PASS (4 tabs, 4 charts, 0 errors); Local Docker BLOCKED (daemon inactive; CI build active) | PARTIAL |

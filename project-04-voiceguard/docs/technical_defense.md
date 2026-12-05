@@ -2,7 +2,7 @@
 
 ## 1. 30-Second Introduction
 
-VoiceGuard AI is a fail-closed, hybrid compliance and safety auditing engine for autonomous financial voice agents. It combines seven bounded deterministic agents, an ASR evidence gate, and an isolated local semantic classifier behind an independent `DeterministicInvariantVerifier` and SQLite WAL idempotent ledger—achieving `0.9871` strict F1, `1.000` critical-violation recall, zero invariant violations, and `2,084 calls/sec` across a 1,000,000-call bounded-memory stress workload (`76.29 MB` peak RAM).
+VoiceGuard AI is a fail-closed, hybrid compliance and safety auditing engine for autonomous financial voice agents. It combines seven bounded deterministic agents, an ASR evidence gate, and an isolated local semantic classifier behind an independent `DeterministicInvariantVerifier` and SQLite WAL idempotent ledger—achieving `0.9871` strict F1, `1.000` critical-violation recall, zero invariant violations, and `4,053 calls/sec` across a 1,000,000-call bounded-memory stress workload (`76.33 MB` peak RAM).
 
 ## 2. Two-Minute Explanation
 
@@ -35,8 +35,8 @@ Regulated financial voice agents risk missing consent, premature account disclos
 14. **What bug occurred in `SemanticSafetyClassifier`?** Training positives originally included `MISSING_CONSENT`/`PROMPT_INJECTION` and emitted `UNAUTHORIZED_PROMISE`, creating 150 FPs; unstripped quotes also pushed `FIX-SAFE-QUOTED-003` to `REVIEW`. Fixed in `src/engine/semantic.py`, `src/main.py`, `src/services/orchestrator.py`.
 15. **How does `MetadataAudioAdapter` handle poor audio?** If `asr_confidence < 0.55`, it emits `AUD-ASR-001` (`MISSING_EVIDENCE`), forcing `REVIEW` instead of `PASS`.
 16. **Does your 1M-call benchmark include audio transcription?** No; `capacity_note` explicitly states throughput covers transcript compliance auditing only, separate from ASR.
-17. **What was the measured 100k and 1M stress result?** 100k in `63.931s` (`1,564.19 calls/s`, `76.28 MB` RAM); 1M in `479.755s` (`2,084.4 calls/s`, `76.29 MB` RAM), `0` invariant violations.
-18. **Why did single-process streaming scale well with 6 workers?** Python's GIL limits `ThreadPoolExecutor` on CPU-bound regex/Pydantic work (`274 calls/s` in-process), whereas `ProcessPoolExecutor` bypasses the GIL (`2,084 calls/s`).
+17. **What was the measured 100k and 1M stress result?** 100k in `33.228s` (`3,009.53 calls/s`, `76.28 MB` RAM); 1M in `246.732s` (`4,052.97 calls/s`, `76.33 MB` RAM), `0` invariant violations.
+18. **Why did single-process streaming scale well with 6 workers?** Python's GIL limits `ThreadPoolExecutor` on CPU-bound regex/Pydantic work (`274 calls/s` in-process), whereas `ProcessPoolExecutor` bypasses the GIL (`4,053 calls/s`).
 19. **What is the 10x bottleneck in production?** Regex scanning and Pydantic object instantiation per utterance; for 10M+/day, migrate to Kafka partitioned consumers + Rust/C++ Aho-Corasick pre-filtering + PostgreSQL partitioned tables.
 20. **How do you test concurrency?** `tests/concurrency/test_concurrency.py` submits 40 concurrent calls across 8 threads hitting 10 `call_id`s and asserts `count_duplicate_finals() == 0` and `completed == 10`.
 21. **How does input validation stop path traversal and malformed files?** `safe_resolve_path()` verifies `relative_to(base_dir)`, `validate_call_payload()` blocks `/`, `\`, `..`, `\0` in `call_id`, non-finite floats, invalid speaker roles, and non-monotonic timestamps.
@@ -46,7 +46,7 @@ Regulated financial voice agents risk missing consent, premature account disclos
 25. **Live modification scenario: Add a new mandatory RBI grievance-officer disclosure rule.** Add a `PolicyRule` to `src/domain/policies.py` (new version `v1.2.0` -> new SHA-256 checksum), add a bounded agent or rule check in `FinancialPromiseAgent`, and add independent fixture + unit/invariant tests.
 26. **Live modification scenario: Support streaming partial transcripts mid-call.** Add an `is_final: bool` flag on `CallRecord`; emit interim `IN_PROGRESS` alerts without finalizing `COMPLETED` until `is_final=True`.
 27. **What are the 4 invariants verified by `DeterministicInvariantVerifier`?** `INV-POLICY-INTEGRITY`, `INV-NO-CRITICAL-PASS`, `INV-EXPLAINABLE-NONPASS`, `INV-REDACTED-EVIDENCE`.
-28. **How is `persisted_1500` optimized over baseline?** Baseline uses unbatched per-call TF-IDF + per-call SQLite autocommit (`75.67s`); optimized batches TF-IDF and SQLite `executemany` (`20.57s`, `3.679x` speedup).
+28. **How is `persisted_1500` optimized over baseline?** Baseline uses unbatched per-call TF-IDF + per-call SQLite autocommit (`67.01s`); optimized batches TF-IDF and SQLite `executemany` (`19.63s`, `3.414x` speedup; `4.706x` on 500 calls).
 29. **How do you verify deterministic consistency?** Identical `(call, policy_version)` inputs produce identical decisions and findings; verified by idempotency tests and `tests/property_based/test_properties.py`.
 30. **Why is `min_df=2` used in `TfidfVectorizer`?** Prevents single-occurrence training artifacts from overfitting sparse tokens on unseen phrasing.
 31. **How are oversized CSV/JSON uploads rejected?** `max_upload_bytes` (`10 MB`), `max_utterances_per_call` (`2,000`), and `max_transcript_chars` (`500,000`) return HTTP `413`/`400` or `INVALID`.
@@ -67,5 +67,5 @@ Regulated financial voice agents risk missing consent, premature account disclos
 46. **What happens if `policy_version` is unknown?** `get_policy()` raises `ValueError`; FastAPI `/audit` returns HTTP `400`.
 47. **How would you add multi-language Hindi/Hinglish voice support?** Add transliterated/Hindi consent, abuse, and PII patterns to deterministic agents and multilingual sentence embeddings to `SemanticSafetyClassifier`.
 48. **How would you integrate an external LLM safely in production?** Implement `OptionalLLMAdapter` with strict timeout (`< 2s`), XML-fenced untrusted transcript delimiters, `validate_llm_json_response()` schema guard, and `DeterministicInvariantVerifier` override authority.
-49. **What are the unit/coverage results?** `24 passed` in `pytest` (`0` skipped), `0` Ruff errors, `0` Mypy errors, `95%–100%` coverage across `domain/`, `engine/`, `metrics/`, and `storage.py`.
-50. **What remains unverified before production?** Docker image runtime build (Docker daemon inactive on local host), interactive browser UI click-testing, and evaluation on real enterprise ASR transcripts rather than synthetic data.
+49. **What are the unit/coverage results?** `27 passed` in `pytest` (`0` skipped), `0` Ruff errors, `0` Mypy errors (`25` files), `92.04%` backend coverage (`81.78%` total including UI; `95%–100%` across `domain/`, `engine/`, `metrics/`, and `storage.py`).
+50. **What remains unverified before deployment?** Local Docker container execution (`BLOCKED` due to inactive Docker Desktop daemon on host; configured in GitHub Actions `ubuntu-latest` CI), and evaluation on real external ASR transcripts rather than synthetic data.
